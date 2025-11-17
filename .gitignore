@@ -1,0 +1,45 @@
+# =============== Unity generated ===============
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+sysinfo.txt
+
+# CrashReporter
+crash-reports/
+
+# =============== OS generated ===============
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+
+# =============== Visual Studio / Rider / IDE ===============
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+.idea/
+
+# =============== Others ===============
+*.apk
+*.aab
+*.xcodeproj
+*.xcworkspace
+*.xcuserdata
+
+# Package manager
+Packages/manifest.json
