@@ -43,3 +43,5 @@ ehthumbs.db
 
 # Package manager
 Packages/manifest.json
+# Bỏ toàn bộ folder Scenes
+Assets/Scenes/

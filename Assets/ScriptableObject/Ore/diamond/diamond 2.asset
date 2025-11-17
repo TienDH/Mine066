@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7723d2c9bef7b2439c34edb83d0a309, type: 3}
+  m_Name: diamond 2
+  m_EditorClassIdentifier: 
+  tile: {fileID: 11400000, guid: 834fbc77f6f8dfa4ba26812ac909ed99, type: 2}
+  minDepth: -316
+  maxDepth: -400
+  seedChancePerTile: 0.0005
+  veinSizeMin: 1
+  veinSizeMax: 1
+  branchChance: 0.45
+  avoidExposedToAir: 1

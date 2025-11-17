@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb025366b4c069d478324acb931d78bd, type: 3}
+  m_Name: pickaxe_1 4
+  m_EditorClassIdentifier: 
+  id: 5
+  displayName: 
+  icon: {fileID: 2243923174128423612, guid: be2a33b18138c7040ad698329dc869ff, type: 3}
+  basePower: 10
+  maxDurability: 50
+  durabilityLossPerBlock: 1
+  repairFullCost: 250
+  upgradeCost: 99999
+  handSprite: {fileID: 2243923174128423612, guid: be2a33b18138c7040ad698329dc869ff, type: 3}

@@ -1,0 +1,2418 @@
+fileFormatVersion: 2
+guid: 31ad2e76c3d3ce44dbb01705db618e80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2503261101405499859
+    second: Z8_0
+  - first:
+      213: -3964715938838924390
+    second: Z8_1
+  - first:
+      213: 4365149663351885573
+    second: Z8_2
+  - first:
+      213: -6798334167473064163
+    second: Z8_3
+  - first:
+      213: -579971456334348173
+    second: Z8_4
+  - first:
+      213: 8279641483508880651
+    second: Z8_5
+  - first:
+      213: 8490740229026156145
+    second: Z8_6
+  - first:
+      213: -4449444661944215657
+    second: Z8_7
+  - first:
+      213: 7242958461658401493
+    second: Z8_8
+  - first:
+      213: 8200430918138505856
+    second: Z8_9
+  - first:
+      213: -8107600099567600514
+    second: Z8_10
+  - first:
+      213: 5038250866966572598
+    second: Z8_11
+  - first:
+      213: -8934902600301282299
+    second: Z8_12
+  - first:
+      213: 7485967440075432572
+    second: Z8_13
+  - first:
+      213: -5452150887452194500
+    second: Z8_14
+  - first:
+      213: -2313403025334363719
+    second: Z8_15
+  - first:
+      213: -9041646629809169328
+    second: Z8_16
+  - first:
+      213: -6636077140606535718
+    second: Z8_17
+  - first:
+      213: -62282500927188928
+    second: Z8_18
+  - first:
+      213: -2726614732573403439
+    second: Z8_19
+  - first:
+      213: -4623698698425913211
+    second: Z8_20
+  - first:
+      213: -4438854179912085629
+    second: Z8_21
+  - first:
+      213: 5592772321684608218
+    second: Z8_22
+  - first:
+      213: 5452875332750892760
+    second: Z8_23
+  - first:
+      213: 4082724329681765109
+    second: Z8_24
+  - first:
+      213: -991839798651175907
+    second: Z8_25
+  - first:
+      213: -2479525606975269971
+    second: Z8_26
+  - first:
+      213: 7353653287517168088
+    second: Z8_27
+  - first:
+      213: -7826490743203575015
+    second: Z8_28
+  - first:
+      213: -2451638154918168221
+    second: Z8_29
+  - first:
+      213: -5352607766273540974
+    second: Z8_30
+  - first:
+      213: -1009723763671339073
+    second: Z8_31
+  - first:
+      213: -8755704490251727633
+    second: Z8_32
+  - first:
+      213: 6779376144847251370
+    second: Z8_33
+  - first:
+      213: -8824246165960253396
+    second: Z8_34
+  - first:
+      213: -305063662124991284
+    second: Z8_35
+  - first:
+      213: 162870126881787890
+    second: Z8_36
+  - first:
+      213: 8056813485117549918
+    second: Z8_37
+  - first:
+      213: -3577048358582041097
+    second: Z8_38
+  - first:
+      213: 6297116518216907911
+    second: Z8_39
+  - first:
+      213: -254256043029550618
+    second: Z8_40
+  - first:
+      213: 4256745231870460935
+    second: Z8_41
+  - first:
+      213: -980508992214241404
+    second: Z8_42
+  - first:
+      213: 6320516394560214581
+    second: Z8_43
+  - first:
+      213: 3081627485410684557
+    second: Z8_44
+  - first:
+      213: 6132258208821297770
+    second: Z8_45
+  - first:
+      213: 8916800037585829174
+    second: Z8_46
+  - first:
+      213: 8924438025837987751
+    second: Z8_47
+  - first:
+      213: 682867633900687010
+    second: Z8_48
+  - first:
+      213: 7323637400495416090
+    second: Z8_49
+  - first:
+      213: -2623722683824369799
+    second: Z8_50
+  - first:
+      213: 6495911334523043600
+    second: Z8_51
+  - first:
+      213: 563687502561895737
+    second: Z8_52
+  - first:
+      213: 4975739753269101502
+    second: Z8_53
+  - first:
+      213: -8083621311956973624
+    second: Z8_54
+  - first:
+      213: 989871481077159459
+    second: Z8_55
+  - first:
+      213: -3495429469569930371
+    second: Z8_56
+  - first:
+      213: 5414973280938441311
+    second: Z8_57
+  - first:
+      213: -5617644365158051114
+    second: Z8_58
+  - first:
+      213: 4151601539255959031
+    second: Z8_59
+  - first:
+      213: 1470697287247794056
+    second: Z8_60
+  - first:
+      213: -3714094770846382527
+    second: Z8_61
+  - first:
+      213: 2244796585069258935
+    second: Z8_62
+  - first:
+      213: -7808869588255254753
+    second: Z8_63
+  - first:
+      213: 4840706645919080588
+    second: Z8_64
+  - first:
+      213: 2231461222171875393
+    second: Z8_65
+  - first:
+      213: -2359886667505211345
+    second: Z8_66
+  - first:
+      213: 2087668595255202520
+    second: Z8_67
+  - first:
+      213: -4673534051107863144
+    second: Z8_68
+  - first:
+      213: 8687367855249578740
+    second: Z8_69
+  - first:
+      213: 5653688121458140968
+    second: Z8_70
+  - first:
+      213: 2304261914831440432
+    second: Z8_71
+  - first:
+      213: -5879734790339628028
+    second: Z8_72
+  - first:
+      213: 8060833933024841020
+    second: Z8_73
+  - first:
+      213: 8199335359813624124
+    second: Z8_74
+  - first:
+      213: -2833837602955221764
+    second: Z8_75
+  - first:
+      213: -5260083311939021498
+    second: Z8_76
+  - first:
+      213: -4667945682912569672
+    second: Z8_77
+  - first:
+      213: 8902302987867844847
+    second: Z8_78
+  - first:
+      213: 2428813439655367390
+    second: Z8_79
+  - first:
+      213: 7925196395537576493
+    second: Z8_80
+  - first:
+      213: -566882330082261490
+    second: Z8_81
+  - first:
+      213: -6929254335132005199
+    second: Z8_82
+  - first:
+      213: -4262424785938059928
+    second: Z8_83
+  - first:
+      213: -6215777491797634827
+    second: Z8_84
+  - first:
+      213: -2938112259415776303
+    second: Z8_85
+  - first:
+      213: -971017079513850490
+    second: Z8_86
+  - first:
+      213: -5561228193255839416
+    second: Z8_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Z8_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 422
+        width: 167
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1f35975be5db220800000000000000
+      internalID: 2503261101405499859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_1
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 422
+        width: 167
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a933d2e0cdf7af8c0800000000000000
+      internalID: -3964715938838924390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_2
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 431
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f4183cd70249c30800000000000000
+      internalID: 4365149663351885573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_3
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 431
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17fd53081777a1a0800000000000000
+      internalID: -6798334167473064163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_4
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 431
+        width: 47
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3704355880783f7f0800000000000000
+      internalID: -579971456334348173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_5
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 431
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b059224df0237e270800000000000000
+      internalID: 8279641483508880651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_6
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 473
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e093f904b25d570800000000000000
+      internalID: 8490740229026156145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_7
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 455
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7979e0577a56042c0800000000000000
+      internalID: -4449444661944215657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_8
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 473
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da0f069858248460800000000000000
+      internalID: 7242958461658401493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_9
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 455
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08aa6c8e878cdc170800000000000000
+      internalID: 8200430918138505856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_10
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 455
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cf9545aa40c7f80800000000000000
+      internalID: -8107600099567600514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_11
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 470
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ea8de38767be540800000000000000
+      internalID: 5038250866966572598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_12
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 464
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cf3569c69d00480800000000000000
+      internalID: -8934902600301282299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_13
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 464
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7226d179bf73e760800000000000000
+      internalID: 7485967440075432572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_14
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 455
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39c49397a11654b0800000000000000
+      internalID: -5452150887452194500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_15
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 455
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b991a4943425efd0800000000000000
+      internalID: -2313403025334363719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_16
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 455
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cdd9d7b4e958280800000000000000
+      internalID: -9041646629809169328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_17
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 455
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7be04000be7e3a0800000000000000
+      internalID: -6636077140606535718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_18
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 374
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0401388356ab22ff0800000000000000
+      internalID: -62282500927188928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_19
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 374
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d69d91d85e192ad0800000000000000
+      internalID: -2726614732573403439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_20
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 374
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58033ebf78255dfb0800000000000000
+      internalID: -4623698698425913211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_21
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 374
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f059434a50662c0800000000000000
+      internalID: -4438854179912085629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_22
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 419
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4d5a77bc48d9d40800000000000000
+      internalID: 5592772321684608218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_23
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 419
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de5b1d79318cab40800000000000000
+      internalID: 5452875332750892760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_24
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 410
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2c68a8520c8a830800000000000000
+      internalID: 4082724329681765109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_25
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 407
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c3d4745f64c32f0800000000000000
+      internalID: -991839798651175907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_26
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 353
+        width: 167
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da311c8f894f69dd0800000000000000
+      internalID: -2479525606975269971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_27
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 353
+        width: 167
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d128d324bc6d0660800000000000000
+      internalID: 7353653287517168088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_28
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 410
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bc775b228b26390800000000000000
+      internalID: -7826490743203575015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_29
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 410
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369fe4266180afdd0800000000000000
+      internalID: -2451638154918168221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_30
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 371
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cb44d8897b7b5b0800000000000000
+      internalID: -5352607766273540974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_31
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 368
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf6911369dbcf1f0800000000000000
+      internalID: -1009723763671339073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_32
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 365
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecc044e72d7d7680800000000000000
+      internalID: -8755704490251727633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_33
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 371
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7a0606fae251e50800000000000000
+      internalID: 6779376144847251370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_34
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 284
+        width: 167
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20265b6ddaf98580800000000000000
+      internalID: -8824246165960253396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_35
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 284
+        width: 167
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccf821373234cbf0800000000000000
+      internalID: -305063662124991284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_36
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 317
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffcf497481a24200800000000000000
+      internalID: 162870126881787890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_37
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 317
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d220a8d2d8fcf60800000000000000
+      internalID: 8056813485117549918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_38
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 317
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5c25a4875cb5ec0800000000000000
+      internalID: -3577048358582041097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_39
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 317
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c30991c1ad36750800000000000000
+      internalID: 6297116518216907911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_40
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 260
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e92a39d973b87cf0800000000000000
+      internalID: -254256043029550618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_41
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 260
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7040af43c3ff21b30800000000000000
+      internalID: 4256745231870460935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_42
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 260
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f6efb34488462f0800000000000000
+      internalID: -980508992214241404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_43
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 260
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5365bce5c2cf6b750800000000000000
+      internalID: 6320516394560214581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_44
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 284
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8eebfdeed324ca20800000000000000
+      internalID: 3081627485410684557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_45
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 287
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6244cfc9582a1550800000000000000
+      internalID: 6132258208821297770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_46
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 287
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d3e751466debb70800000000000000
+      internalID: 8916800037585829174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_47
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 215
+        width: 167
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7cf0ec919f9db70800000000000000
+      internalID: 8924438025837987751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_48
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 215
+        width: 167
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae034bbe780a7900800000000000000
+      internalID: 682867633900687010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_49
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 233
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a136b48d969c2a560800000000000000
+      internalID: 7323637400495416090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_50
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 233
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f8381ce1aa69bd0800000000000000
+      internalID: -2623722683824369799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_51
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 230
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ffda221fc162a50800000000000000
+      internalID: 6495911334523043600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_52
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 230
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935678a0cce92d700800000000000000
+      internalID: 563687502561895737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_53
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 145
+        width: 167
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3056861f06d0540800000000000000
+      internalID: 4975739753269101502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_54
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 146
+        width: 167
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c70702ee3531df80800000000000000
+      internalID: -8083621311956973624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_55
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 146
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326d4e21edabcbd00800000000000000
+      internalID: 989871481077159459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_56
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 146
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b2ad0ca6dbd7fc0800000000000000
+      internalID: -3495429469569930371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_57
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 146
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a319e5289d52b40800000000000000
+      internalID: 5414973280938441311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_58
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 146
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d29744a63e1a02b0800000000000000
+      internalID: -5617644365158051114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_59
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 137
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdf0549a937d9930800000000000000
+      internalID: 4151601539255959031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_60
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 137
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f09820467f86410800000000000000
+      internalID: 1470697287247794056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_61
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 149
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146c099eb72e47cc0800000000000000
+      internalID: -3714094770846382527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_62
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 149
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b82016c99e172f10800000000000000
+      internalID: 2244796585069258935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_63
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 95
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17d1be8b7251a390800000000000000
+      internalID: -7808869588255254753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_64
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 95
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8021eb1c05ad2340800000000000000
+      internalID: 4840706645919080588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_65
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 95
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1481d95a82eb7fe10800000000000000
+      internalID: 2231461222171875393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_66
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 95
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28eb21449fff3fd0800000000000000
+      internalID: -2359886667505211345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_67
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 83
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2dce4c683e8fc10800000000000000
+      internalID: 2087668595255202520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_68
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 83
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895060eba85442fb0800000000000000
+      internalID: -4673534051107863144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_69
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 128
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa5c45690bbf8870800000000000000
+      internalID: 8687367855249578740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_70
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 122
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827ab56546fe57e40800000000000000
+      internalID: 5653688121458140968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_71
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 98
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a4df6c0026aff10800000000000000
+      internalID: 2304261914831440432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_72
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 92
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404fc404c5cf66ea0800000000000000
+      internalID: -5879734790339628028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_73
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 29
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d4c5301c5dddf60800000000000000
+      internalID: 8060833933024841020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_74
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 29
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31adfb5114e9c170800000000000000
+      internalID: 8199335359813624124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_75
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 29
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4a5b4e6bf2ca8d0800000000000000
+      internalID: -2833837602955221764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_76
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 29
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6451aeec81e6007b0800000000000000
+      internalID: -5260083311939021498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_77
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 29
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b69d2b1220283fb0800000000000000
+      internalID: -4667945682912569672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_78
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 29
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0f2caa6655b8b70800000000000000
+      internalID: 8902302987867844847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_79
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 44
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed25a5874f0e4b120800000000000000
+      internalID: 2428813439655367390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_80
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 44
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22393bd124fbfd60800000000000000
+      internalID: 7925196395537576493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_81
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 44
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06400636870228f0800000000000000
+      internalID: -566882330082261490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_82
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 44
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc0f1c15e756df90800000000000000
+      internalID: -6929254335132005199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_83
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 14
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d67509d33d8d4c0800000000000000
+      internalID: -4262424785938059928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_84
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 14
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f09886cd4f1db9a0800000000000000
+      internalID: -6215777491797634827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_85
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 14
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d36d43877ab937d0800000000000000
+      internalID: -2938112259415776303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_86
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 14
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d5db06c114682f0800000000000000
+      internalID: -971017079513850490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8_87
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 17
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84929124c6c82d2b0800000000000000
+      internalID: -5561228193255839416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Z8_0: 2503261101405499859
+      Z8_1: -3964715938838924390
+      Z8_10: -8107600099567600514
+      Z8_11: 5038250866966572598
+      Z8_12: -8934902600301282299
+      Z8_13: 7485967440075432572
+      Z8_14: -5452150887452194500
+      Z8_15: -2313403025334363719
+      Z8_16: -9041646629809169328
+      Z8_17: -6636077140606535718
+      Z8_18: -62282500927188928
+      Z8_19: -2726614732573403439
+      Z8_2: 4365149663351885573
+      Z8_20: -4623698698425913211
+      Z8_21: -4438854179912085629
+      Z8_22: 5592772321684608218
+      Z8_23: 5452875332750892760
+      Z8_24: 4082724329681765109
+      Z8_25: -991839798651175907
+      Z8_26: -2479525606975269971
+      Z8_27: 7353653287517168088
+      Z8_28: -7826490743203575015
+      Z8_29: -2451638154918168221
+      Z8_3: -6798334167473064163
+      Z8_30: -5352607766273540974
+      Z8_31: -1009723763671339073
+      Z8_32: -8755704490251727633
+      Z8_33: 6779376144847251370
+      Z8_34: -8824246165960253396
+      Z8_35: -305063662124991284
+      Z8_36: 162870126881787890
+      Z8_37: 8056813485117549918
+      Z8_38: -3577048358582041097
+      Z8_39: 6297116518216907911
+      Z8_4: -579971456334348173
+      Z8_40: -254256043029550618
+      Z8_41: 4256745231870460935
+      Z8_42: -980508992214241404
+      Z8_43: 6320516394560214581
+      Z8_44: 3081627485410684557
+      Z8_45: 6132258208821297770
+      Z8_46: 8916800037585829174
+      Z8_47: 8924438025837987751
+      Z8_48: 682867633900687010
+      Z8_49: 7323637400495416090
+      Z8_5: 8279641483508880651
+      Z8_50: -2623722683824369799
+      Z8_51: 6495911334523043600
+      Z8_52: 563687502561895737
+      Z8_53: 4975739753269101502
+      Z8_54: -8083621311956973624
+      Z8_55: 989871481077159459
+      Z8_56: -3495429469569930371
+      Z8_57: 5414973280938441311
+      Z8_58: -5617644365158051114
+      Z8_59: 4151601539255959031
+      Z8_6: 8490740229026156145
+      Z8_60: 1470697287247794056
+      Z8_61: -3714094770846382527
+      Z8_62: 2244796585069258935
+      Z8_63: -7808869588255254753
+      Z8_64: 4840706645919080588
+      Z8_65: 2231461222171875393
+      Z8_66: -2359886667505211345
+      Z8_67: 2087668595255202520
+      Z8_68: -4673534051107863144
+      Z8_69: 8687367855249578740
+      Z8_7: -4449444661944215657
+      Z8_70: 5653688121458140968
+      Z8_71: 2304261914831440432
+      Z8_72: -5879734790339628028
+      Z8_73: 8060833933024841020
+      Z8_74: 8199335359813624124
+      Z8_75: -2833837602955221764
+      Z8_76: -5260083311939021498
+      Z8_77: -4667945682912569672
+      Z8_78: 8902302987867844847
+      Z8_79: 2428813439655367390
+      Z8_8: 7242958461658401493
+      Z8_80: 7925196395537576493
+      Z8_81: -566882330082261490
+      Z8_82: -6929254335132005199
+      Z8_83: -4262424785938059928
+      Z8_84: -6215777491797634827
+      Z8_85: -2938112259415776303
+      Z8_86: -971017079513850490
+      Z8_87: -5561228193255839416
+      Z8_9: 8200430918138505856
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

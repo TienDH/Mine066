@@ -1,0 +1,2444 @@
+fileFormatVersion: 2
+guid: 8664a9a96b3bc514ebe84f6a0e5c7bde
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6216449486825672573
+    second: Z8Bort-expfffffffort_0
+  - first:
+      213: 3176947883025893919
+    second: Z8Bort-expfffffffort_1
+  - first:
+      213: 2365837342642473963
+    second: Z8Bort-expfffffffort_2
+  - first:
+      213: -1999362998171014332
+    second: Z8Bort-expfffffffort_3
+  - first:
+      213: -3966239974449340799
+    second: Z8Bort-expfffffffort_4
+  - first:
+      213: -6417516505957532456
+    second: Z8Bort-expfffffffort_5
+  - first:
+      213: 3067262309302431975
+    second: Z8Bort-expfffffffort_6
+  - first:
+      213: -6737385007281199305
+    second: Z8Bort-expfffffffort_7
+  - first:
+      213: -6836298463971164468
+    second: Z8Bort-expfffffffort_8
+  - first:
+      213: 8718919402588041260
+    second: Z8Bort-expfffffffort_9
+  - first:
+      213: 7377921684330558691
+    second: Z8Bort-expfffffffort_10
+  - first:
+      213: -900753461281436589
+    second: Z8Bort-expfffffffort_11
+  - first:
+      213: -7744871245552409914
+    second: Z8Bort-expfffffffort_12
+  - first:
+      213: -7537432555454517426
+    second: Z8Bort-expfffffffort_13
+  - first:
+      213: -3418679415877036066
+    second: Z8Bort-expfffffffort_14
+  - first:
+      213: -6434124197458889728
+    second: Z8Bort-expfffffffort_15
+  - first:
+      213: -6433580276606487959
+    second: Z8Bort-expfffffffort_16
+  - first:
+      213: -245359832573581181
+    second: Z8Bort-expfffffffort_17
+  - first:
+      213: 376349952301603958
+    second: Z8Bort-expfffffffort_18
+  - first:
+      213: -6501007193852034470
+    second: Z8Bort-expfffffffort_19
+  - first:
+      213: -399549506080277687
+    second: Z8Bort-expfffffffort_20
+  - first:
+      213: -1063154043907847699
+    second: Z8Bort-expfffffffort_21
+  - first:
+      213: 1933589209192488134
+    second: Z8Bort-expfffffffort_22
+  - first:
+      213: 6521656908423817258
+    second: Z8Bort-expfffffffort_23
+  - first:
+      213: 1311925978905593274
+    second: Z8Bort-expfffffffort_24
+  - first:
+      213: 491792929566642836
+    second: Z8Bort-expfffffffort_25
+  - first:
+      213: -3404310605697467674
+    second: Z8Bort-expfffffffort_26
+  - first:
+      213: 1064153831362679788
+    second: Z8Bort-expfffffffort_27
+  - first:
+      213: 3504752301034024483
+    second: Z8Bort-expfffffffort_28
+  - first:
+      213: -3251172949564803771
+    second: Z8Bort-expfffffffort_29
+  - first:
+      213: 7256289140288591504
+    second: Z8Bort-expfffffffort_30
+  - first:
+      213: -1882449380824149671
+    second: Z8Bort-expfffffffort_31
+  - first:
+      213: -1672154285702620769
+    second: Z8Bort-expfffffffort_32
+  - first:
+      213: 6843339056221254278
+    second: Z8Bort-expfffffffort_33
+  - first:
+      213: 7327261992706873197
+    second: Z8Bort-expfffffffort_34
+  - first:
+      213: 4934215770172020938
+    second: Z8Bort-expfffffffort_35
+  - first:
+      213: -5692132984492203964
+    second: Z8Bort-expfffffffort_36
+  - first:
+      213: -1893146206082552778
+    second: Z8Bort-expfffffffort_37
+  - first:
+      213: -3182618190861243732
+    second: Z8Bort-expfffffffort_38
+  - first:
+      213: -2227581377293988292
+    second: Z8Bort-expfffffffort_39
+  - first:
+      213: -1253522006730714783
+    second: Z8Bort-expfffffffort_40
+  - first:
+      213: 3808358751706410121
+    second: Z8Bort-expfffffffort_41
+  - first:
+      213: -5963077626114215222
+    second: Z8Bort-expfffffffort_42
+  - first:
+      213: 7428988342353740303
+    second: Z8Bort-expfffffffort_43
+  - first:
+      213: -3371421595535611246
+    second: Z8Bort-expfffffffort_44
+  - first:
+      213: 5348863512575693862
+    second: Z8Bort-expfffffffort_45
+  - first:
+      213: 1393939487047642526
+    second: Z8Bort-expfffffffort_46
+  - first:
+      213: -8618917737855314140
+    second: Z8Bort-expfffffffort_47
+  - first:
+      213: -1059958589444957621
+    second: Z8Bort-expfffffffort_48
+  - first:
+      213: 4288298151615878091
+    second: Z8Bort-expfffffffort_49
+  - first:
+      213: 3972110757402060200
+    second: Z8Bort-expfffffffort_50
+  - first:
+      213: 7550597959918266003
+    second: Z8Bort-expfffffffort_51
+  - first:
+      213: -2860227205293006379
+    second: Z8Bort-expfffffffort_52
+  - first:
+      213: 4732199843366937345
+    second: Z8Bort-expfffffffort_53
+  - first:
+      213: -4471135918577641112
+    second: Z8Bort-expfffffffort_54
+  - first:
+      213: -5343325047934919432
+    second: Z8Bort-expfffffffort_55
+  - first:
+      213: 8778386611021083163
+    second: Z8Bort-expfffffffort_56
+  - first:
+      213: 516599867883330038
+    second: Z8Bort-expfffffffort_57
+  - first:
+      213: 5068245003619744670
+    second: Z8Bort-expfffffffort_58
+  - first:
+      213: 8971177668702038251
+    second: Z8Bort-expfffffffort_59
+  - first:
+      213: 4500567560886682231
+    second: Z8Bort-expfffffffort_60
+  - first:
+      213: 1543722589135701525
+    second: Z8Bort-expfffffffort_61
+  - first:
+      213: -2379861980354700219
+    second: Z8Bort-expfffffffort_62
+  - first:
+      213: -3425676511549317823
+    second: Z8Bort-expfffffffort_63
+  - first:
+      213: 1507325203718704065
+    second: Z8Bort-expfffffffort_64
+  - first:
+      213: 2030873857175561244
+    second: Z8Bort-expfffffffort_65
+  - first:
+      213: -8257788040602177210
+    second: Z8Bort-expfffffffort_66
+  - first:
+      213: 7741391733121457947
+    second: Z8Bort-expfffffffort_67
+  - first:
+      213: -2601497925468245535
+    second: Z8Bort-expfffffffort_68
+  - first:
+      213: -4729432602691256911
+    second: Z8Bort-expfffffffort_69
+  - first:
+      213: -1679667760103796149
+    second: Z8Bort-expfffffffort_70
+  - first:
+      213: -5572779014897605775
+    second: Z8Bort-expfffffffort_71
+  - first:
+      213: -8007925906007560469
+    second: Z8Bort-expfffffffort_72
+  - first:
+      213: -7241467503319134079
+    second: Z8Bort-expfffffffort_73
+  - first:
+      213: 1500143265089232137
+    second: Z8Bort-expfffffffort_74
+  - first:
+      213: 3085350885415690681
+    second: Z8Bort-expfffffffort_75
+  - first:
+      213: 4822403824754579513
+    second: Z8Bort-expfffffffort_76
+  - first:
+      213: -8154304857284712723
+    second: Z8Bort-expfffffffort_77
+  - first:
+      213: -4820886203259122833
+    second: Z8Bort-expfffffffort_78
+  - first:
+      213: -5085063699845452993
+    second: Z8Bort-expfffffffort_79
+  - first:
+      213: 5829764721852790233
+    second: Z8Bort-expfffffffort_80
+  - first:
+      213: 5662949863364847328
+    second: Z8Bort-expfffffffort_81
+  - first:
+      213: 3245851202824946698
+    second: Z8Bort-expfffffffort_82
+  - first:
+      213: 3684534193726209660
+    second: Z8Bort-expfffffffort_83
+  - first:
+      213: 7075001104571249005
+    second: Z8Bort-expfffffffort_84
+  - first:
+      213: 506423205248704889
+    second: Z8Bort-expfffffffort_85
+  - first:
+      213: 897044431504724081
+    second: Z8Bort-expfffffffort_86
+  - first:
+      213: -7838415216335731371
+    second: Z8Bort-expfffffffort_87
+  - first:
+      213: -6742370137410944308
+    second: Z8Bort-expfffffffort_88
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 422
+        width: 167
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f47624fd3454650800000000000000
+      internalID: 6216449486825672573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_1
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 422
+        width: 167
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a00b57449c61c20800000000000000
+      internalID: 3176947883025893919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_2
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 431
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb0f84478425d020800000000000000
+      internalID: 2365837342642473963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_3
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 431
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44be4fc32f5d044e0800000000000000
+      internalID: -1999362998171014332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_4
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 431
+        width: 47
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e1efcd1c515f8c0800000000000000
+      internalID: -3966239974449340799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_5
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 431
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcf1324db660f6a0800000000000000
+      internalID: -6417516505957532456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_6
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 473
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e07aeab1da119a20800000000000000
+      internalID: 3067262309302431975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_7
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 455
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73726f538000082a0800000000000000
+      internalID: -6737385007281199305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_8
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 473
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce337c64c69021a0800000000000000
+      internalID: -6836298463971164468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_9
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 455
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2075887003dff870800000000000000
+      internalID: 8718919402588041260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_10
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 455
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4bc279ea4a36660800000000000000
+      internalID: 7377921684330558691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_11
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 470
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ccd16df71ef73f0800000000000000
+      internalID: -900753461281436589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_12
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 464
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c226b1e2a0b48490800000000000000
+      internalID: -7744871245552409914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_13
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 464
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f2bad9609a56790800000000000000
+      internalID: -7537432555454517426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_14
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 455
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed795b72f296e80d0800000000000000
+      internalID: -3418679415877036066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_15
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 455
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004b7b1c12665b6a0800000000000000
+      internalID: -6434124197458889728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_16
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 455
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96239e233d457b6a0800000000000000
+      internalID: -6433580276606487959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_17
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 455
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3886d41488e489cf0800000000000000
+      internalID: -245359832573581181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_18
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 374
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c1c22a940193500800000000000000
+      internalID: 376349952301603958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_19
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 374
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52c038a668c7c5a0800000000000000
+      internalID: -6501007193852034470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_20
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 374
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bf6e357d3847af0800000000000000
+      internalID: -399549506080277687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_21
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 374
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de94a57a70bee31f0800000000000000
+      internalID: -1063154043907847699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_22
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 419
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc5273242d75da10800000000000000
+      internalID: 1933589209192488134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_23
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 419
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28e29da764918a50800000000000000
+      internalID: 6521656908423817258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_24
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 410
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab546481ab5e43210800000000000000
+      internalID: 1311925978905593274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_25
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 407
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4925ed5501333d600800000000000000
+      internalID: 491792929566642836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_26
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 353
+        width: 167
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eabe4a7a8571c0d0800000000000000
+      internalID: -3404310605697467674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_27
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 353
+        width: 167
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce35eb08542a4ce00800000000000000
+      internalID: 1064153831362679788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_28
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 410
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eadd816a163a030800000000000000
+      internalID: 3504752301034024483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_29
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 410
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545b4d58d6381e2d0800000000000000
+      internalID: -3251172949564803771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_30
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 371
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0961d62178483b460800000000000000
+      internalID: 7256289140288591504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_31
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 370
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9519254034230e5e0800000000000000
+      internalID: -1882449380824149671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_32
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 365
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f995c0f59805bc8e0800000000000000
+      internalID: -1672154285702620769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_33
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 371
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682ff933d9c68fe50800000000000000
+      internalID: 6843339056221254278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_34
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 284
+        width: 167
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67938bf5f9afa560800000000000000
+      internalID: 7327261992706873197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_35
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 284
+        width: 167
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8db32b91bd97440800000000000000
+      internalID: 4934215770172020938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_36
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 317
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440ee05753b7101b0800000000000000
+      internalID: -5692132984492203964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_37
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 317
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c229e4e813ab5e0800000000000000
+      internalID: -1893146206082552778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_38
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 317
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caae40e1e9115d3d0800000000000000
+      internalID: -3182618190861243732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_39
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 317
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ecd122a8a0611e0800000000000000
+      internalID: -2227581377293988292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_40
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 260
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1615ea650689a9ee0800000000000000
+      internalID: -1253522006730714783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_41
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 260
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ce5bc6b120ad430800000000000000
+      internalID: 3808358751706410121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_42
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 260
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2f1672e74ee3da0800000000000000
+      internalID: -5963077626114215222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_43
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 260
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0243827981191760800000000000000
+      internalID: 7428988342353740303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_44
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 284
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ae402ebed4631d0800000000000000
+      internalID: -3371421595535611246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_45
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 284
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6245f13760bfa3a40800000000000000
+      internalID: 5348863512575693862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_46
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 287
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d6ddbf394485310800000000000000
+      internalID: 1393939487047642526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_47
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 287
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42712de7bf3736880800000000000000
+      internalID: -8618917737855314140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_48
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 215
+        width: 167
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a528f57454a41f0800000000000000
+      internalID: -1059958589444957621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_49
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 215
+        width: 167
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc35702d278138b30800000000000000
+      internalID: 4288298151615878091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_50
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 233
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5257f40b5cf1730800000000000000
+      internalID: 3972110757402060200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_51
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 233
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396a7baf6dc19c860800000000000000
+      internalID: 7550597959918266003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_52
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 230
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d12a9bc28e6e48d0800000000000000
+      internalID: -2860227205293006379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_53
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 230
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103ab0e6fa62ca140800000000000000
+      internalID: 4732199843366937345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_54
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 145
+        width: 167
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86990b6329553f1c0800000000000000
+      internalID: -4471135918577641112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_55
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 146
+        width: 167
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc5466dd22b8d5b0800000000000000
+      internalID: -5343325047934919432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_56
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 146
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12f4f2ec1813d970800000000000000
+      internalID: 8778386611021083163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_57
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 146
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f91330c7d45b2700800000000000000
+      internalID: 516599867883330038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_58
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 146
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b37636af5065640800000000000000
+      internalID: 5068245003619744670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_59
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 146
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8e6efee86008c70800000000000000
+      internalID: 8971177668702038251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_60
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 137
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7720c420a5a357e30800000000000000
+      internalID: 4500567560886682231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_61
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 137
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5160e2d04876c6510800000000000000
+      internalID: 1543722589135701525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_62
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 149
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c108e432809fed0800000000000000
+      internalID: -2379861980354700219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_63
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 149
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d14bddc5d8570d0800000000000000
+      internalID: -3425676511549317823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_64
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 95
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb85a069481be410800000000000000
+      internalID: 1507325203718704065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_65
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 95
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14a398530d1f2c10800000000000000
+      internalID: 2030873857175561244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_66
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 95
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64130795781766d80800000000000000
+      internalID: -8257788040602177210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_67
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 95
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f99dff3c2fe6b60800000000000000
+      internalID: 7741391733121457947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_68
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 83
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1bc8c8b6f95ebd0800000000000000
+      internalID: -2601497925468245535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_69
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 83
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bdbf6ffa1ead5eb0800000000000000
+      internalID: -4729432602691256911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_70
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 128
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42565a421f90b8e0800000000000000
+      internalID: -1679667760103796149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_71
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 122
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173e645030389a2b0800000000000000
+      internalID: -5572779014897605775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_72
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 98
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee65c8f0d12ed090800000000000000
+      internalID: -8007925906007560469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_73
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 92
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180d0243ca3218b90800000000000000
+      internalID: -7241467503319134079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_74
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 29
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d96dbf95491d410800000000000000
+      internalID: 1500143265089232137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_75
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 29
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1a3ac884e51da20800000000000000
+      internalID: 3085350885415690681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_76
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 29
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9385bf97abe9ce240800000000000000
+      internalID: 4822403824754579513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_77
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 29
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de66d478fe616de80800000000000000
+      internalID: -8154304857284712723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_78
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 29
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b88205a85c81db0800000000000000
+      internalID: -4820886203259122833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_79
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 29
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b6a7eb1893e69b0800000000000000
+      internalID: -5085063699845452993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_80
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 44
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5b32a802c77e050800000000000000
+      internalID: 5829764721852790233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_81
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 44
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e665baa5e6d69e40800000000000000
+      internalID: 5662949863364847328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_82
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 44
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04c722c8749b0d20800000000000000
+      internalID: 3245851202824946698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_83
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 44
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7eb4d3e358122330800000000000000
+      internalID: 3684534193726209660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_84
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 14
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61377705047f2260800000000000000
+      internalID: 7075001104571249005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_85
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 14
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9712dd6d83d270700800000000000000
+      internalID: 506423205248704889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_86
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 14
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170d49f5821f27c00800000000000000
+      internalID: 897044431504724081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_87
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 14
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555ca44f3ea583390800000000000000
+      internalID: -7838415216335731371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Z8Bort-expfffffffort_88
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 17
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc24b67251a4e62a0800000000000000
+      internalID: -6742370137410944308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Z8Bort-expfffffffort_0: 6216449486825672573
+      Z8Bort-expfffffffort_1: 3176947883025893919
+      Z8Bort-expfffffffort_10: 7377921684330558691
+      Z8Bort-expfffffffort_11: -900753461281436589
+      Z8Bort-expfffffffort_12: -7744871245552409914
+      Z8Bort-expfffffffort_13: -7537432555454517426
+      Z8Bort-expfffffffort_14: -3418679415877036066
+      Z8Bort-expfffffffort_15: -6434124197458889728
+      Z8Bort-expfffffffort_16: -6433580276606487959
+      Z8Bort-expfffffffort_17: -245359832573581181
+      Z8Bort-expfffffffort_18: 376349952301603958
+      Z8Bort-expfffffffort_19: -6501007193852034470
+      Z8Bort-expfffffffort_2: 2365837342642473963
+      Z8Bort-expfffffffort_20: -399549506080277687
+      Z8Bort-expfffffffort_21: -1063154043907847699
+      Z8Bort-expfffffffort_22: 1933589209192488134
+      Z8Bort-expfffffffort_23: 6521656908423817258
+      Z8Bort-expfffffffort_24: 1311925978905593274
+      Z8Bort-expfffffffort_25: 491792929566642836
+      Z8Bort-expfffffffort_26: -3404310605697467674
+      Z8Bort-expfffffffort_27: 1064153831362679788
+      Z8Bort-expfffffffort_28: 3504752301034024483
+      Z8Bort-expfffffffort_29: -3251172949564803771
+      Z8Bort-expfffffffort_3: -1999362998171014332
+      Z8Bort-expfffffffort_30: 7256289140288591504
+      Z8Bort-expfffffffort_31: -1882449380824149671
+      Z8Bort-expfffffffort_32: -1672154285702620769
+      Z8Bort-expfffffffort_33: 6843339056221254278
+      Z8Bort-expfffffffort_34: 7327261992706873197
+      Z8Bort-expfffffffort_35: 4934215770172020938
+      Z8Bort-expfffffffort_36: -5692132984492203964
+      Z8Bort-expfffffffort_37: -1893146206082552778
+      Z8Bort-expfffffffort_38: -3182618190861243732
+      Z8Bort-expfffffffort_39: -2227581377293988292
+      Z8Bort-expfffffffort_4: -3966239974449340799
+      Z8Bort-expfffffffort_40: -1253522006730714783
+      Z8Bort-expfffffffort_41: 3808358751706410121
+      Z8Bort-expfffffffort_42: -5963077626114215222
+      Z8Bort-expfffffffort_43: 7428988342353740303
+      Z8Bort-expfffffffort_44: -3371421595535611246
+      Z8Bort-expfffffffort_45: 5348863512575693862
+      Z8Bort-expfffffffort_46: 1393939487047642526
+      Z8Bort-expfffffffort_47: -8618917737855314140
+      Z8Bort-expfffffffort_48: -1059958589444957621
+      Z8Bort-expfffffffort_49: 4288298151615878091
+      Z8Bort-expfffffffort_5: -6417516505957532456
+      Z8Bort-expfffffffort_50: 3972110757402060200
+      Z8Bort-expfffffffort_51: 7550597959918266003
+      Z8Bort-expfffffffort_52: -2860227205293006379
+      Z8Bort-expfffffffort_53: 4732199843366937345
+      Z8Bort-expfffffffort_54: -4471135918577641112
+      Z8Bort-expfffffffort_55: -5343325047934919432
+      Z8Bort-expfffffffort_56: 8778386611021083163
+      Z8Bort-expfffffffort_57: 516599867883330038
+      Z8Bort-expfffffffort_58: 5068245003619744670
+      Z8Bort-expfffffffort_59: 8971177668702038251
+      Z8Bort-expfffffffort_6: 3067262309302431975
+      Z8Bort-expfffffffort_60: 4500567560886682231
+      Z8Bort-expfffffffort_61: 1543722589135701525
+      Z8Bort-expfffffffort_62: -2379861980354700219
+      Z8Bort-expfffffffort_63: -3425676511549317823
+      Z8Bort-expfffffffort_64: 1507325203718704065
+      Z8Bort-expfffffffort_65: 2030873857175561244
+      Z8Bort-expfffffffort_66: -8257788040602177210
+      Z8Bort-expfffffffort_67: 7741391733121457947
+      Z8Bort-expfffffffort_68: -2601497925468245535
+      Z8Bort-expfffffffort_69: -4729432602691256911
+      Z8Bort-expfffffffort_7: -6737385007281199305
+      Z8Bort-expfffffffort_70: -1679667760103796149
+      Z8Bort-expfffffffort_71: -5572779014897605775
+      Z8Bort-expfffffffort_72: -8007925906007560469
+      Z8Bort-expfffffffort_73: -7241467503319134079
+      Z8Bort-expfffffffort_74: 1500143265089232137
+      Z8Bort-expfffffffort_75: 3085350885415690681
+      Z8Bort-expfffffffort_76: 4822403824754579513
+      Z8Bort-expfffffffort_77: -8154304857284712723
+      Z8Bort-expfffffffort_78: -4820886203259122833
+      Z8Bort-expfffffffort_79: -5085063699845452993
+      Z8Bort-expfffffffort_8: -6836298463971164468
+      Z8Bort-expfffffffort_80: 5829764721852790233
+      Z8Bort-expfffffffort_81: 5662949863364847328
+      Z8Bort-expfffffffort_82: 3245851202824946698
+      Z8Bort-expfffffffort_83: 3684534193726209660
+      Z8Bort-expfffffffort_84: 7075001104571249005
+      Z8Bort-expfffffffort_85: 506423205248704889
+      Z8Bort-expfffffffort_86: 897044431504724081
+      Z8Bort-expfffffffort_87: -7838415216335731371
+      Z8Bort-expfffffffort_88: -6742370137410944308
+      Z8Bort-expfffffffort_9: 8718919402588041260
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cf5795cb7bcbda4f8523d9b987af174, type: 3}
+  m_Name: MapConfig
+  m_EditorClassIdentifier: 
+  width: 256
+  height: 516
+  seed: 12345
+  grassTile: {fileID: 11400000, guid: 271dc775e5f67c142b383f4100284b77, type: 2}
+  dirtTile: {fileID: 11400000, guid: 23493f28835e77f4eb1800c11f474af6, type: 2}
+  bedrockTile: {fileID: 11400000, guid: 23493f28835e77f4eb1800c11f474af6, type: 2}
+  baseSurfaceY: 0
+  surfaceAmplitude: 3
+  surfaceNoiseScale: 0.05
+  dirtDepth: 16
+  dirtDepthJitter: 2
+  dirtJitterNoiseScale: 0.12
+  layers:
+  - id: stone
+    tile: {fileID: 11400000, guid: 8cd9934b34021ba4a9a4c9faf5684027, type: 2}
+    thickness: 100
+    extendsToBottom: 0
+    edgeNoiseScale: 0
+    edgeAmplitude: 0
+    bufferRows: 0
+  - id: deep_stone
+    tile: {fileID: 11400000, guid: ba1295c83743c694c94d3cbabe5eed28, type: 2}
+    thickness: 100
+    extendsToBottom: 0
+    edgeNoiseScale: 0
+    edgeAmplitude: 0
+    bufferRows: 0
+  - id: blue
+    tile: {fileID: 11400000, guid: 131e5cae8fdf9194d95a3a64c4843418, type: 2}
+    thickness: 100
+    extendsToBottom: 0
+    edgeNoiseScale: 0
+    edgeAmplitude: 0
+    bufferRows: 0
+  - id: red_stone
+    tile: {fileID: 11400000, guid: 04a3aba0a041ca640992fa9bcc072f95, type: 2}
+    thickness: 100
+    extendsToBottom: 0
+    edgeNoiseScale: 0
+    edgeAmplitude: 0
+    bufferRows: 0
+  - id: purble
+    tile: {fileID: 11400000, guid: cf84f10778528ff41aca3814c54dd5c0, type: 2}
+    thickness: 100
+    extendsToBottom: 0
+    edgeNoiseScale: 0
+    edgeAmplitude: 0
+    bufferRows: 0
+  ores:
+  - {fileID: 11400000, guid: d23f72b6b8012d542b5ab9f2c082a1e0, type: 2}
+  - {fileID: 11400000, guid: 066c05705ab4fd4478996a9b0ed6a2a3, type: 2}
+  - {fileID: 11400000, guid: c7ee0ece92938d2478f04f2f305ae3dc, type: 2}
+  - {fileID: 11400000, guid: 18f55b884a092d144bc1f88ac5036016, type: 2}
+  - {fileID: 11400000, guid: c8e23dcd4a5c6db4183424594c65d44d, type: 2}
+  - {fileID: 11400000, guid: d446f9efa79ee3342bff9227ff5d0593, type: 2}
+  - {fileID: 11400000, guid: d2bbcdc0744898c41847d67bb3d0ff62, type: 2}
+  - {fileID: 11400000, guid: 2c0b16db730c54e4b9d0eb63fd078bf1, type: 2}
+  - {fileID: 11400000, guid: 25398191daa60f44db91655333b7c1d2, type: 2}
+  - {fileID: 11400000, guid: c2c74daa536641d46b56b937d43190f2, type: 2}
+  - {fileID: 11400000, guid: 9132721b6137c3b40a0840bd5e4a4ef9, type: 2}
+  - {fileID: 11400000, guid: f517237a29e1c17408dcadb697a61796, type: 2}
+  - {fileID: 11400000, guid: fa9dde97a816b33468c9b93cbac970f1, type: 2}
+  - {fileID: 11400000, guid: d6e41ceededbc1642a9f0568b17c8f19, type: 2}
+  - {fileID: 11400000, guid: 56496850d03942e41949cd6ed319098e, type: 2}
+  - {fileID: 11400000, guid: d48e2e5e9352eda44bc611b194411618, type: 2}
+  - {fileID: 11400000, guid: 6b4283e3a6fa4e54181478aec0b7dcc8, type: 2}
+  - {fileID: 11400000, guid: 86b1e62ab9f97554cb5e30195b6c416a, type: 2}
+  - {fileID: 11400000, guid: 4ca0eb0a94fb6464f82431de253b14c0, type: 2}
+  - {fileID: 11400000, guid: 5d03753b978766f49a54fd0d07e63c5c, type: 2}
+  - {fileID: 11400000, guid: d95dbbc44972ec1458703f3e2025e88f, type: 2}
+  - {fileID: 11400000, guid: ab878a3711e45c34b9163180c76ee8c5, type: 2}
+  - {fileID: 11400000, guid: 5bded85ebaaec214f848a5669d882795, type: 2}
+  - {fileID: 11400000, guid: 8cef7cfc4b7fff64192d247135ef9107, type: 2}
+  - {fileID: 11400000, guid: 2e99953d6c3898242b11d4b19db2e395, type: 2}
+  edgeFalloffWidthTiles: 128
+  edgeFalloffPower: 1
+  edgeMinMultiplier: 0
+  usePerLayerDepthFalloff: 1
+  perLayerDepthFalloffPower: 1.2
+  perLayerDepthMinMultiplier: 0.2

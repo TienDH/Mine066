@@ -1,0 +1,5551 @@
+fileFormatVersion: 2
+guid: 6755eb7a916f14347befe74fb27d8efb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2284884378063375728
+    second: 2D_Cute_Platform_ALL_by_AxulArt_0
+  - first:
+      213: 8318774739375282154
+    second: 2D_Cute_Platform_ALL_by_AxulArt_1
+  - first:
+      213: 4480719636902361178
+    second: 2D_Cute_Platform_ALL_by_AxulArt_2
+  - first:
+      213: 1910590077602075452
+    second: 2D_Cute_Platform_ALL_by_AxulArt_3
+  - first:
+      213: 4391008731669296810
+    second: 2D_Cute_Platform_ALL_by_AxulArt_4
+  - first:
+      213: -2880762863281162434
+    second: 2D_Cute_Platform_ALL_by_AxulArt_5
+  - first:
+      213: -2691891775133863367
+    second: 2D_Cute_Platform_ALL_by_AxulArt_6
+  - first:
+      213: -1217428048074269119
+    second: 2D_Cute_Platform_ALL_by_AxulArt_7
+  - first:
+      213: -8594748235730622968
+    second: 2D_Cute_Platform_ALL_by_AxulArt_8
+  - first:
+      213: -1580123869540944222
+    second: 2D_Cute_Platform_ALL_by_AxulArt_9
+  - first:
+      213: -7932681572950582712
+    second: 2D_Cute_Platform_ALL_by_AxulArt_10
+  - first:
+      213: 1037901576914606494
+    second: 2D_Cute_Platform_ALL_by_AxulArt_11
+  - first:
+      213: -7777199610707610990
+    second: 2D_Cute_Platform_ALL_by_AxulArt_12
+  - first:
+      213: 8975266364985278686
+    second: 2D_Cute_Platform_ALL_by_AxulArt_13
+  - first:
+      213: 8142874419401299474
+    second: 2D_Cute_Platform_ALL_by_AxulArt_14
+  - first:
+      213: -5025686848188020335
+    second: 2D_Cute_Platform_ALL_by_AxulArt_15
+  - first:
+      213: 6589901981973552030
+    second: 2D_Cute_Platform_ALL_by_AxulArt_16
+  - first:
+      213: 199885715513310009
+    second: 2D_Cute_Platform_ALL_by_AxulArt_17
+  - first:
+      213: 7174594154613891096
+    second: 2D_Cute_Platform_ALL_by_AxulArt_18
+  - first:
+      213: 9064578071504673392
+    second: 2D_Cute_Platform_ALL_by_AxulArt_19
+  - first:
+      213: -8553459873444840989
+    second: 2D_Cute_Platform_ALL_by_AxulArt_20
+  - first:
+      213: 8794521725719273289
+    second: 2D_Cute_Platform_ALL_by_AxulArt_21
+  - first:
+      213: -425907531809844482
+    second: 2D_Cute_Platform_ALL_by_AxulArt_22
+  - first:
+      213: -2315180965919768759
+    second: 2D_Cute_Platform_ALL_by_AxulArt_23
+  - first:
+      213: 1356321343755827425
+    second: 2D_Cute_Platform_ALL_by_AxulArt_24
+  - first:
+      213: 376568309766379361
+    second: 2D_Cute_Platform_ALL_by_AxulArt_25
+  - first:
+      213: 5253348668378007066
+    second: 2D_Cute_Platform_ALL_by_AxulArt_26
+  - first:
+      213: -5918572556136384269
+    second: 2D_Cute_Platform_ALL_by_AxulArt_27
+  - first:
+      213: -1436277073118235087
+    second: 2D_Cute_Platform_ALL_by_AxulArt_28
+  - first:
+      213: -311496332558741150
+    second: 2D_Cute_Platform_ALL_by_AxulArt_29
+  - first:
+      213: 8013134019565475840
+    second: 2D_Cute_Platform_ALL_by_AxulArt_30
+  - first:
+      213: 7195381507557049392
+    second: 2D_Cute_Platform_ALL_by_AxulArt_31
+  - first:
+      213: 612244530845004377
+    second: 2D_Cute_Platform_ALL_by_AxulArt_32
+  - first:
+      213: 333388842647542785
+    second: 2D_Cute_Platform_ALL_by_AxulArt_33
+  - first:
+      213: 269015424830224260
+    second: 2D_Cute_Platform_ALL_by_AxulArt_34
+  - first:
+      213: 6141616790900419068
+    second: 2D_Cute_Platform_ALL_by_AxulArt_35
+  - first:
+      213: -8389328452890814985
+    second: 2D_Cute_Platform_ALL_by_AxulArt_36
+  - first:
+      213: -1860259188371506403
+    second: 2D_Cute_Platform_ALL_by_AxulArt_37
+  - first:
+      213: 1462250354881020842
+    second: 2D_Cute_Platform_ALL_by_AxulArt_38
+  - first:
+      213: -4546830307685066134
+    second: 2D_Cute_Platform_ALL_by_AxulArt_39
+  - first:
+      213: 575302217119725180
+    second: 2D_Cute_Platform_ALL_by_AxulArt_40
+  - first:
+      213: 3973617948357177046
+    second: 2D_Cute_Platform_ALL_by_AxulArt_41
+  - first:
+      213: -7424146644561642304
+    second: 2D_Cute_Platform_ALL_by_AxulArt_42
+  - first:
+      213: -2325600266671262072
+    second: 2D_Cute_Platform_ALL_by_AxulArt_43
+  - first:
+      213: 6617433537188073546
+    second: 2D_Cute_Platform_ALL_by_AxulArt_44
+  - first:
+      213: -6469793530098542651
+    second: 2D_Cute_Platform_ALL_by_AxulArt_45
+  - first:
+      213: 9100903713490854073
+    second: 2D_Cute_Platform_ALL_by_AxulArt_46
+  - first:
+      213: 5257224826898725872
+    second: 2D_Cute_Platform_ALL_by_AxulArt_47
+  - first:
+      213: 7274817190381729967
+    second: 2D_Cute_Platform_ALL_by_AxulArt_48
+  - first:
+      213: 1282794624960093444
+    second: 2D_Cute_Platform_ALL_by_AxulArt_49
+  - first:
+      213: 811330875254892881
+    second: 2D_Cute_Platform_ALL_by_AxulArt_50
+  - first:
+      213: 9081130871560285686
+    second: 2D_Cute_Platform_ALL_by_AxulArt_51
+  - first:
+      213: 4126187265030565332
+    second: 2D_Cute_Platform_ALL_by_AxulArt_52
+  - first:
+      213: -5654119940582647710
+    second: 2D_Cute_Platform_ALL_by_AxulArt_53
+  - first:
+      213: 8970230985281297808
+    second: 2D_Cute_Platform_ALL_by_AxulArt_54
+  - first:
+      213: 7240913291277754773
+    second: 2D_Cute_Platform_ALL_by_AxulArt_55
+  - first:
+      213: -9127244690680310668
+    second: 2D_Cute_Platform_ALL_by_AxulArt_56
+  - first:
+      213: 5932540884746554781
+    second: 2D_Cute_Platform_ALL_by_AxulArt_57
+  - first:
+      213: -6063896742032570762
+    second: 2D_Cute_Platform_ALL_by_AxulArt_58
+  - first:
+      213: 6100476998306612964
+    second: 2D_Cute_Platform_ALL_by_AxulArt_59
+  - first:
+      213: 4101679555127070854
+    second: 2D_Cute_Platform_ALL_by_AxulArt_60
+  - first:
+      213: -3043559483814194222
+    second: 2D_Cute_Platform_ALL_by_AxulArt_61
+  - first:
+      213: -2467984096060202199
+    second: 2D_Cute_Platform_ALL_by_AxulArt_62
+  - first:
+      213: -4981654687264480699
+    second: 2D_Cute_Platform_ALL_by_AxulArt_63
+  - first:
+      213: 8413353891043534516
+    second: 2D_Cute_Platform_ALL_by_AxulArt_64
+  - first:
+      213: 2392406747041051498
+    second: 2D_Cute_Platform_ALL_by_AxulArt_65
+  - first:
+      213: 711685093331093533
+    second: 2D_Cute_Platform_ALL_by_AxulArt_66
+  - first:
+      213: 7074154710248523207
+    second: 2D_Cute_Platform_ALL_by_AxulArt_67
+  - first:
+      213: 7940859210300175175
+    second: 2D_Cute_Platform_ALL_by_AxulArt_68
+  - first:
+      213: 828535754913157839
+    second: 2D_Cute_Platform_ALL_by_AxulArt_69
+  - first:
+      213: 3695262245411183034
+    second: 2D_Cute_Platform_ALL_by_AxulArt_70
+  - first:
+      213: 2386994921566100454
+    second: 2D_Cute_Platform_ALL_by_AxulArt_71
+  - first:
+      213: 7857544629354792651
+    second: 2D_Cute_Platform_ALL_by_AxulArt_72
+  - first:
+      213: 3990982660586947944
+    second: 2D_Cute_Platform_ALL_by_AxulArt_73
+  - first:
+      213: 5360468385987305857
+    second: 2D_Cute_Platform_ALL_by_AxulArt_74
+  - first:
+      213: 4587145455671365114
+    second: 2D_Cute_Platform_ALL_by_AxulArt_75
+  - first:
+      213: 1620820597238876425
+    second: 2D_Cute_Platform_ALL_by_AxulArt_76
+  - first:
+      213: -8563911372395080243
+    second: 2D_Cute_Platform_ALL_by_AxulArt_77
+  - first:
+      213: 6915149144921961420
+    second: 2D_Cute_Platform_ALL_by_AxulArt_78
+  - first:
+      213: 7366277380641010127
+    second: 2D_Cute_Platform_ALL_by_AxulArt_79
+  - first:
+      213: -2181796936519080823
+    second: 2D_Cute_Platform_ALL_by_AxulArt_80
+  - first:
+      213: -449804515021787259
+    second: 2D_Cute_Platform_ALL_by_AxulArt_81
+  - first:
+      213: -4351389534252096324
+    second: 2D_Cute_Platform_ALL_by_AxulArt_82
+  - first:
+      213: 4514067179360805843
+    second: 2D_Cute_Platform_ALL_by_AxulArt_83
+  - first:
+      213: 6434899906105304454
+    second: 2D_Cute_Platform_ALL_by_AxulArt_84
+  - first:
+      213: 7726264378022630589
+    second: 2D_Cute_Platform_ALL_by_AxulArt_85
+  - first:
+      213: 1852620737915607738
+    second: 2D_Cute_Platform_ALL_by_AxulArt_86
+  - first:
+      213: -5268751246986186121
+    second: 2D_Cute_Platform_ALL_by_AxulArt_87
+  - first:
+      213: 7746197051504294602
+    second: 2D_Cute_Platform_ALL_by_AxulArt_88
+  - first:
+      213: 2308679830611624513
+    second: 2D_Cute_Platform_ALL_by_AxulArt_89
+  - first:
+      213: 5613647637141713051
+    second: 2D_Cute_Platform_ALL_by_AxulArt_90
+  - first:
+      213: -5025576392657824147
+    second: 2D_Cute_Platform_ALL_by_AxulArt_91
+  - first:
+      213: -2651246533129673074
+    second: 2D_Cute_Platform_ALL_by_AxulArt_92
+  - first:
+      213: -5658670122010323000
+    second: 2D_Cute_Platform_ALL_by_AxulArt_93
+  - first:
+      213: -4643607909066307536
+    second: 2D_Cute_Platform_ALL_by_AxulArt_94
+  - first:
+      213: 7144578157809944495
+    second: 2D_Cute_Platform_ALL_by_AxulArt_95
+  - first:
+      213: 2508482901268140991
+    second: 2D_Cute_Platform_ALL_by_AxulArt_96
+  - first:
+      213: 1494040978675436403
+    second: 2D_Cute_Platform_ALL_by_AxulArt_97
+  - first:
+      213: -408130085822615595
+    second: 2D_Cute_Platform_ALL_by_AxulArt_98
+  - first:
+      213: 874192023311529386
+    second: 2D_Cute_Platform_ALL_by_AxulArt_99
+  - first:
+      213: 5937119698619592884
+    second: 2D_Cute_Platform_ALL_by_AxulArt_100
+  - first:
+      213: 3665596256636424544
+    second: 2D_Cute_Platform_ALL_by_AxulArt_101
+  - first:
+      213: 5426394456286500839
+    second: 2D_Cute_Platform_ALL_by_AxulArt_102
+  - first:
+      213: -6086828795411967506
+    second: 2D_Cute_Platform_ALL_by_AxulArt_103
+  - first:
+      213: 6703798576168393778
+    second: 2D_Cute_Platform_ALL_by_AxulArt_104
+  - first:
+      213: -3751985749476230531
+    second: 2D_Cute_Platform_ALL_by_AxulArt_105
+  - first:
+      213: 4130450053259241080
+    second: 2D_Cute_Platform_ALL_by_AxulArt_106
+  - first:
+      213: -1376262871687861029
+    second: 2D_Cute_Platform_ALL_by_AxulArt_107
+  - first:
+      213: 1943422560033357560
+    second: 2D_Cute_Platform_ALL_by_AxulArt_108
+  - first:
+      213: 7566008269734353621
+    second: 2D_Cute_Platform_ALL_by_AxulArt_109
+  - first:
+      213: -1344190373200687622
+    second: 2D_Cute_Platform_ALL_by_AxulArt_110
+  - first:
+      213: 3754769150782877158
+    second: 2D_Cute_Platform_ALL_by_AxulArt_111
+  - first:
+      213: -1487865728813663207
+    second: 2D_Cute_Platform_ALL_by_AxulArt_112
+  - first:
+      213: -5047822698401311688
+    second: 2D_Cute_Platform_ALL_by_AxulArt_113
+  - first:
+      213: 6979233222240038837
+    second: 2D_Cute_Platform_ALL_by_AxulArt_114
+  - first:
+      213: -8467046129984416451
+    second: 2D_Cute_Platform_ALL_by_AxulArt_115
+  - first:
+      213: 8334989122380749919
+    second: 2D_Cute_Platform_ALL_by_AxulArt_116
+  - first:
+      213: -4388738154125082968
+    second: 2D_Cute_Platform_ALL_by_AxulArt_117
+  - first:
+      213: 3697335509646079513
+    second: 2D_Cute_Platform_ALL_by_AxulArt_118
+  - first:
+      213: 2181132778567094061
+    second: 2D_Cute_Platform_ALL_by_AxulArt_119
+  - first:
+      213: -1416131623028490071
+    second: 2D_Cute_Platform_ALL_by_AxulArt_120
+  - first:
+      213: -459868882556876736
+    second: 2D_Cute_Platform_ALL_by_AxulArt_121
+  - first:
+      213: -6358740405381073697
+    second: 2D_Cute_Platform_ALL_by_AxulArt_122
+  - first:
+      213: -4406731032505151084
+    second: 2D_Cute_Platform_ALL_by_AxulArt_123
+  - first:
+      213: 1549294649851247954
+    second: 2D_Cute_Platform_ALL_by_AxulArt_124
+  - first:
+      213: 1850606189322208816
+    second: 2D_Cute_Platform_ALL_by_AxulArt_125
+  - first:
+      213: 3737352467293569225
+    second: 2D_Cute_Platform_ALL_by_AxulArt_126
+  - first:
+      213: 4064512339892686061
+    second: 2D_Cute_Platform_ALL_by_AxulArt_127
+  - first:
+      213: -3240682823848902583
+    second: 2D_Cute_Platform_ALL_by_AxulArt_128
+  - first:
+      213: 1659821126823701901
+    second: 2D_Cute_Platform_ALL_by_AxulArt_129
+  - first:
+      213: -7660427834102133128
+    second: 2D_Cute_Platform_ALL_by_AxulArt_130
+  - first:
+      213: 7551529720050958022
+    second: 2D_Cute_Platform_ALL_by_AxulArt_131
+  - first:
+      213: 1034475427966202842
+    second: 2D_Cute_Platform_ALL_by_AxulArt_132
+  - first:
+      213: -1830524320731729277
+    second: 2D_Cute_Platform_ALL_by_AxulArt_133
+  - first:
+      213: -4969394322912143547
+    second: 2D_Cute_Platform_ALL_by_AxulArt_134
+  - first:
+      213: -4742530806316600642
+    second: 2D_Cute_Platform_ALL_by_AxulArt_135
+  - first:
+      213: -2755362987995896366
+    second: 2D_Cute_Platform_ALL_by_AxulArt_136
+  - first:
+      213: -8442412551991979820
+    second: 2D_Cute_Platform_ALL_by_AxulArt_137
+  - first:
+      213: -468564919662677257
+    second: 2D_Cute_Platform_ALL_by_AxulArt_138
+  - first:
+      213: 7464424252230096177
+    second: 2D_Cute_Platform_ALL_by_AxulArt_139
+  - first:
+      213: -6185949249388515549
+    second: 2D_Cute_Platform_ALL_by_AxulArt_140
+  - first:
+      213: -6860134702255279070
+    second: 2D_Cute_Platform_ALL_by_AxulArt_141
+  - first:
+      213: -3031930165130673232
+    second: 2D_Cute_Platform_ALL_by_AxulArt_142
+  - first:
+      213: -3811910738468512065
+    second: 2D_Cute_Platform_ALL_by_AxulArt_143
+  - first:
+      213: 5373012917997754727
+    second: 2D_Cute_Platform_ALL_by_AxulArt_144
+  - first:
+      213: 4984249507868936540
+    second: 2D_Cute_Platform_ALL_by_AxulArt_145
+  - first:
+      213: 8774058777252655174
+    second: 2D_Cute_Platform_ALL_by_AxulArt_146
+  - first:
+      213: -2497773989542990875
+    second: 2D_Cute_Platform_ALL_by_AxulArt_147
+  - first:
+      213: -3772069462940658259
+    second: 2D_Cute_Platform_ALL_by_AxulArt_148
+  - first:
+      213: 4474541155320971607
+    second: 2D_Cute_Platform_ALL_by_AxulArt_149
+  - first:
+      213: -3336534656224385632
+    second: 2D_Cute_Platform_ALL_by_AxulArt_150
+  - first:
+      213: -5899550322440152011
+    second: 2D_Cute_Platform_ALL_by_AxulArt_151
+  - first:
+      213: -9214016926578551126
+    second: 2D_Cute_Platform_ALL_by_AxulArt_152
+  - first:
+      213: -279510626938041490
+    second: 2D_Cute_Platform_ALL_by_AxulArt_153
+  - first:
+      213: 6453267636684347638
+    second: 2D_Cute_Platform_ALL_by_AxulArt_154
+  - first:
+      213: -4732369818386033991
+    second: 2D_Cute_Platform_ALL_by_AxulArt_155
+  - first:
+      213: 7094105934385935330
+    second: 2D_Cute_Platform_ALL_by_AxulArt_156
+  - first:
+      213: 482137597015156219
+    second: 2D_Cute_Platform_ALL_by_AxulArt_157
+  - first:
+      213: -7495740075612976480
+    second: 2D_Cute_Platform_ALL_by_AxulArt_158
+  - first:
+      213: 6548080585483948956
+    second: 2D_Cute_Platform_ALL_by_AxulArt_159
+  - first:
+      213: 1408455344552197305
+    second: 2D_Cute_Platform_ALL_by_AxulArt_160
+  - first:
+      213: -8031353709049871416
+    second: 2D_Cute_Platform_ALL_by_AxulArt_161
+  - first:
+      213: 5521312317068142580
+    second: 2D_Cute_Platform_ALL_by_AxulArt_162
+  - first:
+      213: 6690612590984431528
+    second: 2D_Cute_Platform_ALL_by_AxulArt_163
+  - first:
+      213: 8490474355465442442
+    second: 2D_Cute_Platform_ALL_by_AxulArt_164
+  - first:
+      213: 2611979032490266539
+    second: 2D_Cute_Platform_ALL_by_AxulArt_165
+  - first:
+      213: -8564566051254601060
+    second: 2D_Cute_Platform_ALL_by_AxulArt_166
+  - first:
+      213: 332199112759071329
+    second: 2D_Cute_Platform_ALL_by_AxulArt_167
+  - first:
+      213: 6556164987114058816
+    second: 2D_Cute_Platform_ALL_by_AxulArt_168
+  - first:
+      213: -2977788728402376272
+    second: 2D_Cute_Platform_ALL_by_AxulArt_169
+  - first:
+      213: 7463222990017510323
+    second: 2D_Cute_Platform_ALL_by_AxulArt_170
+  - first:
+      213: -7498135791319479630
+    second: 2D_Cute_Platform_ALL_by_AxulArt_171
+  - first:
+      213: 895391034779805664
+    second: 2D_Cute_Platform_ALL_by_AxulArt_172
+  - first:
+      213: -1771422103020730474
+    second: 2D_Cute_Platform_ALL_by_AxulArt_173
+  - first:
+      213: -2430597389704634562
+    second: 2D_Cute_Platform_ALL_by_AxulArt_174
+  - first:
+      213: 6204457467410637711
+    second: 2D_Cute_Platform_ALL_by_AxulArt_175
+  - first:
+      213: 7512645837387999632
+    second: 2D_Cute_Platform_ALL_by_AxulArt_176
+  - first:
+      213: 6002501483650455833
+    second: 2D_Cute_Platform_ALL_by_AxulArt_177
+  - first:
+      213: -392989891012928425
+    second: 2D_Cute_Platform_ALL_by_AxulArt_178
+  - first:
+      213: -8834467430507595558
+    second: 2D_Cute_Platform_ALL_by_AxulArt_179
+  - first:
+      213: -805263249107462316
+    second: 2D_Cute_Platform_ALL_by_AxulArt_180
+  - first:
+      213: 3810908188366160260
+    second: 2D_Cute_Platform_ALL_by_AxulArt_181
+  - first:
+      213: 8302485085100788354
+    second: 2D_Cute_Platform_ALL_by_AxulArt_182
+  - first:
+      213: 5831166058956130375
+    second: 2D_Cute_Platform_ALL_by_AxulArt_183
+  - first:
+      213: -1843421413512979579
+    second: 2D_Cute_Platform_ALL_by_AxulArt_184
+  - first:
+      213: 1092690345727067522
+    second: 2D_Cute_Platform_ALL_by_AxulArt_185
+  - first:
+      213: -2958137511724000046
+    second: 2D_Cute_Platform_ALL_by_AxulArt_186
+  - first:
+      213: -7446411257948976320
+    second: 2D_Cute_Platform_ALL_by_AxulArt_187
+  - first:
+      213: 4751800353445048958
+    second: 2D_Cute_Platform_ALL_by_AxulArt_188
+  - first:
+      213: 8198025536687246849
+    second: 2D_Cute_Platform_ALL_by_AxulArt_189
+  - first:
+      213: 1356434510221907128
+    second: 2D_Cute_Platform_ALL_by_AxulArt_190
+  - first:
+      213: 2718780531885756306
+    second: 2D_Cute_Platform_ALL_by_AxulArt_191
+  - first:
+      213: 8537015226125407684
+    second: 2D_Cute_Platform_ALL_by_AxulArt_192
+  - first:
+      213: -7736785271716731290
+    second: 2D_Cute_Platform_ALL_by_AxulArt_193
+  - first:
+      213: 3562706753742718332
+    second: 2D_Cute_Platform_ALL_by_AxulArt_194
+  - first:
+      213: 3069467092422194120
+    second: 2D_Cute_Platform_ALL_by_AxulArt_195
+  - first:
+      213: -6739709750698684587
+    second: 2D_Cute_Platform_ALL_by_AxulArt_196
+  - first:
+      213: 8702048413169681
+    second: 2D_Cute_Platform_ALL_by_AxulArt_197
+  - first:
+      213: -6676107024515504413
+    second: 2D_Cute_Platform_ALL_by_AxulArt_198
+  - first:
+      213: -6827335638180712786
+    second: 2D_Cute_Platform_ALL_by_AxulArt_199
+  - first:
+      213: -1300623173512400368
+    second: 2D_Cute_Platform_ALL_by_AxulArt_200
+  - first:
+      213: 9215123937246734129
+    second: 2D_Cute_Platform_ALL_by_AxulArt_201
+  - first:
+      213: 1809527596125346098
+    second: 2D_Cute_Platform_ALL_by_AxulArt_202
+  - first:
+      213: 2413033569593218123
+    second: 2D_Cute_Platform_ALL_by_AxulArt_203
+  - first:
+      213: -1828584170216907385
+    second: 2D_Cute_Platform_ALL_by_AxulArt_204
+  - first:
+      213: 8791270874050072003
+    second: 2D_Cute_Platform_ALL_by_AxulArt_205
+  - first:
+      213: 7992927601893447570
+    second: 2D_Cute_Platform_ALL_by_AxulArt_206
+  - first:
+      213: 7962543917781059600
+    second: 2D_Cute_Platform_ALL_by_AxulArt_207
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 799
+        width: 129
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d8e4b6c3a85bf10800000000000000
+      internalID: 2284884378063375728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 895
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7d4fafc89327370800000000000000
+      internalID: 8318774739375282154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_2
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 895
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58bea715c6be2e30800000000000000
+      internalID: 4480719636902361178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_3
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 895
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c339bd68d87c38a10800000000000000
+      internalID: 1910590077602075452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_4
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 895
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa679c84d2fffec30800000000000000
+      internalID: 4391008731669296810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_5
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 895
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e373df350797508d0800000000000000
+      internalID: -2880762863281162434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_6
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 863
+        width: 29
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932b95951ba74aad0800000000000000
+      internalID: -2691891775133863367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_7
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 799
+        width: 27
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e9fe6f3a3da1fe0800000000000000
+      internalID: -1217428048074269119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_8
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 815
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8066c5b340259b880800000000000000
+      internalID: -8594748235730622968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_9
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 799
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a675e666b5421ae0800000000000000
+      internalID: -1580123869540944222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_10
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 759
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a5ef7732479e190800000000000000
+      internalID: -7932681572950582712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_11
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 759
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9910d33cfd576e00800000000000000
+      internalID: 1037901576914606494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_12
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 759
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2927770d826d11490800000000000000
+      internalID: -7777199610707610990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 759
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed08579b43d8e8c70800000000000000
+      internalID: 8975266364985278686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_14
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 781
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2169703442d410170800000000000000
+      internalID: 8142874419401299474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_15
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 759
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1998665507c214ab0800000000000000
+      internalID: -5025686848188020335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_16
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 759
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b1d2410f8047b50800000000000000
+      internalID: 6589901981973552030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_17
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 727
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b78dccff226c200800000000000000
+      internalID: 199885715513310009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_18
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 727
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810ea59fe57419360800000000000000
+      internalID: 7174594154613891096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_19
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 727
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ad4d6dab9dbcd70800000000000000
+      internalID: 9064578071504673392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_20
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 727
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e933c230910c4980800000000000000
+      internalID: -8553459873444840989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_21
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 719
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fd3f60aea6c0a70800000000000000
+      internalID: 8794521725719273289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_22
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 719
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef29f4b3b5fd61af0800000000000000
+      internalID: -425907531809844482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_23
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 719
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f3b978d23dedfd0800000000000000
+      internalID: -2315180965919768759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_24
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 687
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8b8d7731f92d210800000000000000
+      internalID: 1356321343755827425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_25
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 687
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1675b41f1e6d93500800000000000000
+      internalID: 376568309766379361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_26
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 687
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1641fbc7c4a7e840800000000000000
+      internalID: 5253348668378007066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_27
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 687
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f87d1e3e910ddda0800000000000000
+      internalID: -5918572556136384269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_28
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 709
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136ffb99c91511ce0800000000000000
+      internalID: -1436277073118235087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_29
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 655
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261dff46cb75dabf0800000000000000
+      internalID: -311496332558741150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_30
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 655
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0085cc57fee543f60800000000000000
+      internalID: 8013134019565475840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_31
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 655
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0344a5dbb512bd360800000000000000
+      internalID: 7195381507557049392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_32
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 655
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95231b038212f7800800000000000000
+      internalID: 612244530845004377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_33
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 679
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cd512d26f60a400800000000000000
+      internalID: 333388842647542785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_34
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 679
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4873b148a1cbbb300800000000000000
+      internalID: 269015424830224260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_35
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 679
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9a1308ee76b3550800000000000000
+      internalID: 6141616790900419068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_36
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 615
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f59d5d783e139b80800000000000000
+      internalID: -8389328452890814985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_37
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 615
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bb5fecf180f26e0800000000000000
+      internalID: -1860259188371506403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_38
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 615
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa34f5f43f4fa4410800000000000000
+      internalID: 1462250354881020842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_39
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 615
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a9370ece966e0c0800000000000000
+      internalID: -4546830307685066134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_40
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 637
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c767ae18152ebf700800000000000000
+      internalID: 575302217119725180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_41
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 639
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de22fc8870252730800000000000000
+      internalID: 3973617948357177046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_42
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 639
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccbe7a26f128f890800000000000000
+      internalID: -7424146644561642304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_43
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 639
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886718701eec9bfd0800000000000000
+      internalID: -2325600266671262072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_44
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 583
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a401adccdb8d5db50800000000000000
+      internalID: 6617433537188073546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_45
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 583
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c71b54101da636a0800000000000000
+      internalID: -6469793530098542651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_46
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 583
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0e7a175b7ec4e70800000000000000
+      internalID: 9100903713490854073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_47
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 583
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbb9a7402a65f840800000000000000
+      internalID: 5257224826898725872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_48
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 606
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8bb96e0b755f460800000000000000
+      internalID: 7274817190381729967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_49
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 600
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dd6843ae66dc110800000000000000
+      internalID: 1282794624960093444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_50
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 600
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159efd6e12d624b00800000000000000
+      internalID: 811330875254892881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_51
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 576
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd2f2ee968a60e70800000000000000
+      internalID: 9081130871560285686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_52
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 560
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd23e0c479234930800000000000000
+      internalID: 4126187265030565332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_53
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 576
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2685e10fed78881b0800000000000000
+      internalID: -5654119940582647710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_54
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 560
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09dd4e60e89ac7c70800000000000000
+      internalID: 8970230985281297808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_55
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 576
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591e3004644ec7460800000000000000
+      internalID: 7240913291277754773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_56
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 570
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4741ee1ef43855180800000000000000
+      internalID: -9127244690680310668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_57
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 575
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9dccc2b08e945250800000000000000
+      internalID: 5932540884746554781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_58
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 570
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67600808a06b8dba0800000000000000
+      internalID: -6063896742032570762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_59
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 576
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6c18c128f39a450800000000000000
+      internalID: 6100476998306612964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_60
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 560
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680d4d1e2d71ce830800000000000000
+      internalID: 4101679555127070854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_61
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 543
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3db7266ca13c5d0800000000000000
+      internalID: -3043559483814194222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_62
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 543
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923a4036a85ffbdd0800000000000000
+      internalID: -2467984096060202199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_63
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 543
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542e0f3b47b9ddab0800000000000000
+      internalID: -4981654687264480699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_64
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 543
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6ec4db9cc32c470800000000000000
+      internalID: 8413353891043534516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_65
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 563
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6331abc249833120800000000000000
+      internalID: 2392406747041051498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_66
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 560
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18c0fb52d960e900800000000000000
+      internalID: 711685093331093533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_67
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 564
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5058e7a327c2260800000000000000
+      internalID: 7074154710248523207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_68
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 559
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743b4591169933e60800000000000000
+      internalID: 7940859210300175175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_69
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 545
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc21f4b11ec8f7b00800000000000000
+      internalID: 828535754913157839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_70
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 543
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab955a11f65384330800000000000000
+      internalID: 3695262245411183034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_71
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 511
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebdb9cfb3f402120800000000000000
+      internalID: 2386994921566100454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_72
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 511
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc68877953b9b0d60800000000000000
+      internalID: 7857544629354792651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_73
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 511
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865470da591d26730800000000000000
+      internalID: 3990982660586947944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_74
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 511
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1812c789895346a40800000000000000
+      internalID: 5360468385987305857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_75
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 511
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdc65afc70d8af30800000000000000
+      internalID: 4587145455671365114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_76
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 511
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9094f07eebf4e7610800000000000000
+      internalID: 1620820597238876425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 359
+        width: 256
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc59678faffd62980800000000000000
+      internalID: -8563911372395080243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 311
+        width: 97
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc37bef528b87ff50800000000000000
+      internalID: 6915149144921961420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_79
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 311
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc13a1edf364a3660800000000000000
+      internalID: 7366277380641010127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_80
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 311
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984aeb2fe33b8b1e0800000000000000
+      internalID: -2181796936519080823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_81
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 311
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f62cf3d29f1c9f0800000000000000
+      internalID: -449804515021787259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_82
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 311
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb42d83f542cc93c0800000000000000
+      internalID: -4351389534252096324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_83
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 311
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3ec0ede2035ae30800000000000000
+      internalID: 4514067179360805843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_84
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 311
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685e99cfe5b5d4950800000000000000
+      internalID: 6434899906105304454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_85
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 311
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db41bcc2484393b60800000000000000
+      internalID: 7726264378022630589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_86
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 311
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba5bfadeb4d5b910800000000000000
+      internalID: 1852620737915607738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_87
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 267
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772fd79e7a2a1e6b0800000000000000
+      internalID: -5268751246986186121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_88
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 267
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca771f5d25008b60800000000000000
+      internalID: 7746197051504294602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_89
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 287
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14207b3f2141a0020800000000000000
+      internalID: 2308679830611624513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_90
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 287
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90fa0a98cea7ed40800000000000000
+      internalID: 5613647637141713051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_91
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 287
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d669a04c5e0914ab0800000000000000
+      internalID: -5025576392657824147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_92
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 287
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86e1d43351e43bd0800000000000000
+      internalID: -2651246533129673074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_93
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 287
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c75574418d5871b0800000000000000
+      internalID: -5658670122010323000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_94
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 295
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03888e7a5379e8fb0800000000000000
+      internalID: -4643607909066307536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_95
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 287
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7c64e1bf3a62360800000000000000
+      internalID: 7144578157809944495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_96
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 287
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb39a3f78ebefc220800000000000000
+      internalID: 2508482901268140991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_97
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 271
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b83d5ba56ebb410800000000000000
+      internalID: 1494040978675436403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_98
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 289
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfa46c69d7065af0800000000000000
+      internalID: -408130085822615595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_99
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 271
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5b6f67301c12c00800000000000000
+      internalID: 874192023311529386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_100
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 271
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0f131e8e2e46250800000000000000
+      internalID: 5937119698619592884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_101
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 271
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061d0decf50ded230800000000000000
+      internalID: 3665596256636424544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_102
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 271
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e71b1af10d6e4b40800000000000000
+      internalID: 5426394456286500839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_103
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 271
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1d9d0c57d378ba0800000000000000
+      internalID: -6086828795411967506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_104
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 279
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c594a694da80d50800000000000000
+      internalID: 6703798576168393778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_105
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 271
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a3428f6d44eebc0800000000000000
+      internalID: -3751985749476230531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_106
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 271
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876a20b707e425930800000000000000
+      internalID: 4130450053259241080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_107
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 273
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc6c7fb53886ece0800000000000000
+      internalID: -1376262871687861029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8feb44b858c68fa10800000000000000
+      internalID: 1943422560033357560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_109
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 247
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da1f255f6cdff860800000000000000
+      internalID: 7566008269734353621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_110
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 251
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd8fd63af9785de0800000000000000
+      internalID: -1344190373200687622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_111
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 247
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed220626ae9b1430800000000000000
+      internalID: 3754769150782877158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_112
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 247
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c7590b00a0a5be0800000000000000
+      internalID: -1487865728813663207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_113
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 247
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834d2a4100882f9b0800000000000000
+      internalID: -5047822698401311688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_114
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 249
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfe83853a73bd060800000000000000
+      internalID: 6979233222240038837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_115
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 247
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35de65b7620f7a80800000000000000
+      internalID: -8467046129984416451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_116
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 247
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cdf363274dba370800000000000000
+      internalID: 8334989122380749919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_117
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 248
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aebb2fb6e11813c0800000000000000
+      internalID: -4388738154125082968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_118
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 247
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91674e38e039f4330800000000000000
+      internalID: 3697335509646079513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_119
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 247
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fc37ab4b0f44e10800000000000000
+      internalID: 2181132778567094061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 223
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a08036bac3e85ce0800000000000000
+      internalID: -1416131623028490071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_121
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 223
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04801f310b73e99f0800000000000000
+      internalID: -459868882556876736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_122
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 231
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd476569a4731c7a0800000000000000
+      internalID: -6358740405381073697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_123
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 231
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49117da497528d2c0800000000000000
+      internalID: -4406731032505151084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_124
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 231
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25dfbc88643308510800000000000000
+      internalID: 1549294649851247954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_125
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 231
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03680b5368caea910800000000000000
+      internalID: 1850606189322208816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_126
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 234
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c08675844ebdd330800000000000000
+      internalID: 3737352467293569225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_127
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 231
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decce7c307c086830800000000000000
+      internalID: 4064512339892686061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_128
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 231
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940c6ce3428c603d0800000000000000
+      internalID: -3240682823848902583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_129
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 55
+        width: 256
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8de30f458ed80710800000000000000
+      internalID: 1659821126823701901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_130
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ec3d8b871b0b590800000000000000
+      internalID: -7660427834102133128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_131
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce317a454c6cc860800000000000000
+      internalID: 7551529720050958022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_132
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3bbccbbe13b5e00800000000000000
+      internalID: 1034475427966202842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_133
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382721e24dba896e0800000000000000
+      internalID: -1830524320731729277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_134
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5479af9313a290bb0800000000000000
+      internalID: -4969394322912143547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_135
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2f621db552f2eb0800000000000000
+      internalID: -4742530806316600642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_136
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5ee3106fbf2c9d0800000000000000
+      internalID: -2755362987995896366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_137
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d01837838686da80800000000000000
+      internalID: -8442412551991979820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_138
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2fb4920b25f79f0800000000000000
+      internalID: -468564919662677257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_139
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1355cf62f46f69760800000000000000
+      internalID: 7464424252230096177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_140
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 40
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f6a97aee7172aa0800000000000000
+      internalID: -6185949249388515549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_141
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2247eb8b5d7ebc0a0800000000000000
+      internalID: -6860134702255279070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_142
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 40
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b34893249b6ce5d0800000000000000
+      internalID: -3031930165130673232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_143
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe5616316f591bc0800000000000000
+      internalID: -3811910738468512065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_144
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76957de08c6c09a40800000000000000
+      internalID: 5373012917997754727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_145
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59817c058c9b2540800000000000000
+      internalID: 4984249507868936540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_146
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640fa8098f7b3c970800000000000000
+      internalID: 8774058777252655174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_147
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb64105acf165dd0800000000000000
+      internalID: -2497773989542990875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_148
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5d2590fcae6abc0800000000000000
+      internalID: -3772069462940658259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_149
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751c5cf3973c81e30800000000000000
+      internalID: 4474541155320971607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_150
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a527fa686f32b1d0800000000000000
+      internalID: -3336534656224385632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_151
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 24
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cd9682d36902ea0800000000000000
+      internalID: -5899550322440152011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_152
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa659d85c6c312080800000000000000
+      internalID: -9214016926578551126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_153
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b4962d09afe1cf0800000000000000
+      internalID: -279510626938041490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_154
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8581589bc9e8950800000000000000
+      internalID: 6453267636684347638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_155
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2125d29be335eb0800000000000000
+      internalID: -4732369818386033991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_156
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 24
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3701ad2c3537260800000000000000
+      internalID: 7094105934385935330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_157
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5e2fa0795e0b600800000000000000
+      internalID: 482137597015156219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_158
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aacd688d18c9f790800000000000000
+      internalID: -7495740075612976480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_159
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93176a69947fda50800000000000000
+      internalID: 6548080585483948956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_160
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcb80e6ca6db8310800000000000000
+      internalID: 1408455344552197305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_161
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c301928a56ea8090800000000000000
+      internalID: -8031353709049871416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_162
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 24
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7e5d89c44af9c40800000000000000
+      internalID: 5521312317068142580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_163
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 32
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7026ff3b4d9dc50800000000000000
+      internalID: 6690612590984431528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_164
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 8
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84d41c117934d570800000000000000
+      internalID: 8490474355465442442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_165
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 26
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafc958571d9f3420800000000000000
+      internalID: 2611979032490266539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_166
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 24
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a799bad8c842980800000000000000
+      internalID: -8564566051254601060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_167
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16254be35553c9400800000000000000
+      internalID: 332199112759071329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_168
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04479c9d15d2cfa50800000000000000
+      internalID: 6556164987114058816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_169
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b90a63bde4cca6d0800000000000000
+      internalID: -2977788728402376272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_170
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbb58f74c1b29760800000000000000
+      internalID: 7463222990017510323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_171
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba82c0893541f790800000000000000
+      internalID: -7498135791319479630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_172
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7ae13f6611d6c00800000000000000
+      internalID: 895391034779805664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_173
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6978c229bf4aa67e0800000000000000
+      internalID: -1771422103020730474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_174
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fd9aa4d88c44ed0800000000000000
+      internalID: -2430597389704634562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_175
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 16
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83e709a139aa1650800000000000000
+      internalID: 6204457467410637711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_176
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 16
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09924dcd597424860800000000000000
+      internalID: 7512645837387999632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_177
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 16
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9199db8fb4b2d4350800000000000000
+      internalID: 6002501483650455833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_178
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 16
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cdad9b6c1db8af0800000000000000
+      internalID: -392989891012928425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_179
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 16
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad836d0ddaaa56580800000000000000
+      internalID: -8834467430507595558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_180
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 16
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457d546675123d4f0800000000000000
+      internalID: -805263249107462316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_181
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 16
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48141376ec013e430800000000000000
+      internalID: 3810908188366160260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_182
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a496a423a583370800000000000000
+      internalID: 8302485085100788354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_183
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7480562c2a67ce050800000000000000
+      internalID: 5831166058956130375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_184
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bd534cdf9da66e0800000000000000
+      internalID: -1843421413512979579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_185
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 8
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2858f8284140a2f00800000000000000
+      internalID: 1092690345727067522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_186
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcdee02b9592f6d0800000000000000
+      internalID: -2958137511724000046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_187
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b4b76e96809a890800000000000000
+      internalID: -7446411257948976320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_188
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 8
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72faaece39c1f140800000000000000
+      internalID: 4751800353445048958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_189
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e03d56acc35c170800000000000000
+      internalID: 8198025536687246849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_190
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b49bd6100603d210800000000000000
+      internalID: 1356434510221907128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_191
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f4c413d7c0bb520800000000000000
+      internalID: 2718780531885756306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_192
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c55e4bfd12997670800000000000000
+      internalID: 8537015226125407684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_193
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666a9df59ca61a490800000000000000
+      internalID: -7736785271716731290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_194
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7548bf9ae6417130800000000000000
+      internalID: 3562706753742718332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_195
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3739dce00f89a20800000000000000
+      internalID: 3069467092422194120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_196
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 8
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f4e54b0bdb772a0800000000000000
+      internalID: -6739709750698684587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_197
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1183c78877aee1000800000000000000
+      internalID: 8702048413169681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_198
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e663416804b953a0800000000000000
+      internalID: -6676107024515504413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_199
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaeafdbe86e6041a0800000000000000
+      internalID: -6827335638180712786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_200
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012f62c5d1243fde0800000000000000
+      internalID: -1300623173512400368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_201
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1376ac8a562b2ef70800000000000000
+      internalID: 9215123937246734129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_202
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239515ae2cbbc1910800000000000000
+      internalID: 1809527596125346098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_203
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4452ba2f31dc7120800000000000000
+      internalID: 2413033569593218123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_204
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d915ca2609f96e0800000000000000
+      internalID: -1828584170216907385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_205
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd0ef3284ed00a70800000000000000
+      internalID: 8791270874050072003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_206
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297164a3e459cee60800000000000000
+      internalID: 7992927601893447570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D_Cute_Platform_ALL_by_AxulArt_207
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01889cf7183a08e60800000000000000
+      internalID: 7962543917781059600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      2D_Cute_Platform_ALL_by_AxulArt_0: 2284884378063375728
+      2D_Cute_Platform_ALL_by_AxulArt_1: 8318774739375282154
+      2D_Cute_Platform_ALL_by_AxulArt_10: -7932681572950582712
+      2D_Cute_Platform_ALL_by_AxulArt_100: 5937119698619592884
+      2D_Cute_Platform_ALL_by_AxulArt_101: 3665596256636424544
+      2D_Cute_Platform_ALL_by_AxulArt_102: 5426394456286500839
+      2D_Cute_Platform_ALL_by_AxulArt_103: -6086828795411967506
+      2D_Cute_Platform_ALL_by_AxulArt_104: 6703798576168393778
+      2D_Cute_Platform_ALL_by_AxulArt_105: -3751985749476230531
+      2D_Cute_Platform_ALL_by_AxulArt_106: 4130450053259241080
+      2D_Cute_Platform_ALL_by_AxulArt_107: -1376262871687861029
+      2D_Cute_Platform_ALL_by_AxulArt_108: 1943422560033357560
+      2D_Cute_Platform_ALL_by_AxulArt_109: 7566008269734353621
+      2D_Cute_Platform_ALL_by_AxulArt_11: 1037901576914606494
+      2D_Cute_Platform_ALL_by_AxulArt_110: -1344190373200687622
+      2D_Cute_Platform_ALL_by_AxulArt_111: 3754769150782877158
+      2D_Cute_Platform_ALL_by_AxulArt_112: -1487865728813663207
+      2D_Cute_Platform_ALL_by_AxulArt_113: -5047822698401311688
+      2D_Cute_Platform_ALL_by_AxulArt_114: 6979233222240038837
+      2D_Cute_Platform_ALL_by_AxulArt_115: -8467046129984416451
+      2D_Cute_Platform_ALL_by_AxulArt_116: 8334989122380749919
+      2D_Cute_Platform_ALL_by_AxulArt_117: -4388738154125082968
+      2D_Cute_Platform_ALL_by_AxulArt_118: 3697335509646079513
+      2D_Cute_Platform_ALL_by_AxulArt_119: 2181132778567094061
+      2D_Cute_Platform_ALL_by_AxulArt_12: -7777199610707610990
+      2D_Cute_Platform_ALL_by_AxulArt_120: -1416131623028490071
+      2D_Cute_Platform_ALL_by_AxulArt_121: -459868882556876736
+      2D_Cute_Platform_ALL_by_AxulArt_122: -6358740405381073697
+      2D_Cute_Platform_ALL_by_AxulArt_123: -4406731032505151084
+      2D_Cute_Platform_ALL_by_AxulArt_124: 1549294649851247954
+      2D_Cute_Platform_ALL_by_AxulArt_125: 1850606189322208816
+      2D_Cute_Platform_ALL_by_AxulArt_126: 3737352467293569225
+      2D_Cute_Platform_ALL_by_AxulArt_127: 4064512339892686061
+      2D_Cute_Platform_ALL_by_AxulArt_128: -3240682823848902583
+      2D_Cute_Platform_ALL_by_AxulArt_129: 1659821126823701901
+      2D_Cute_Platform_ALL_by_AxulArt_13: 8975266364985278686
+      2D_Cute_Platform_ALL_by_AxulArt_130: -7660427834102133128
+      2D_Cute_Platform_ALL_by_AxulArt_131: 7551529720050958022
+      2D_Cute_Platform_ALL_by_AxulArt_132: 1034475427966202842
+      2D_Cute_Platform_ALL_by_AxulArt_133: -1830524320731729277
+      2D_Cute_Platform_ALL_by_AxulArt_134: -4969394322912143547
+      2D_Cute_Platform_ALL_by_AxulArt_135: -4742530806316600642
+      2D_Cute_Platform_ALL_by_AxulArt_136: -2755362987995896366
+      2D_Cute_Platform_ALL_by_AxulArt_137: -8442412551991979820
+      2D_Cute_Platform_ALL_by_AxulArt_138: -468564919662677257
+      2D_Cute_Platform_ALL_by_AxulArt_139: 7464424252230096177
+      2D_Cute_Platform_ALL_by_AxulArt_14: 8142874419401299474
+      2D_Cute_Platform_ALL_by_AxulArt_140: -6185949249388515549
+      2D_Cute_Platform_ALL_by_AxulArt_141: -6860134702255279070
+      2D_Cute_Platform_ALL_by_AxulArt_142: -3031930165130673232
+      2D_Cute_Platform_ALL_by_AxulArt_143: -3811910738468512065
+      2D_Cute_Platform_ALL_by_AxulArt_144: 5373012917997754727
+      2D_Cute_Platform_ALL_by_AxulArt_145: 4984249507868936540
+      2D_Cute_Platform_ALL_by_AxulArt_146: 8774058777252655174
+      2D_Cute_Platform_ALL_by_AxulArt_147: -2497773989542990875
+      2D_Cute_Platform_ALL_by_AxulArt_148: -3772069462940658259
+      2D_Cute_Platform_ALL_by_AxulArt_149: 4474541155320971607
+      2D_Cute_Platform_ALL_by_AxulArt_15: -5025686848188020335
+      2D_Cute_Platform_ALL_by_AxulArt_150: -3336534656224385632
+      2D_Cute_Platform_ALL_by_AxulArt_151: -5899550322440152011
+      2D_Cute_Platform_ALL_by_AxulArt_152: -9214016926578551126
+      2D_Cute_Platform_ALL_by_AxulArt_153: -279510626938041490
+      2D_Cute_Platform_ALL_by_AxulArt_154: 6453267636684347638
+      2D_Cute_Platform_ALL_by_AxulArt_155: -4732369818386033991
+      2D_Cute_Platform_ALL_by_AxulArt_156: 7094105934385935330
+      2D_Cute_Platform_ALL_by_AxulArt_157: 482137597015156219
+      2D_Cute_Platform_ALL_by_AxulArt_158: -7495740075612976480
+      2D_Cute_Platform_ALL_by_AxulArt_159: 6548080585483948956
+      2D_Cute_Platform_ALL_by_AxulArt_16: 6589901981973552030
+      2D_Cute_Platform_ALL_by_AxulArt_160: 1408455344552197305
+      2D_Cute_Platform_ALL_by_AxulArt_161: -8031353709049871416
+      2D_Cute_Platform_ALL_by_AxulArt_162: 5521312317068142580
+      2D_Cute_Platform_ALL_by_AxulArt_163: 6690612590984431528
+      2D_Cute_Platform_ALL_by_AxulArt_164: 8490474355465442442
+      2D_Cute_Platform_ALL_by_AxulArt_165: 2611979032490266539
+      2D_Cute_Platform_ALL_by_AxulArt_166: -8564566051254601060
+      2D_Cute_Platform_ALL_by_AxulArt_167: 332199112759071329
+      2D_Cute_Platform_ALL_by_AxulArt_168: 6556164987114058816
+      2D_Cute_Platform_ALL_by_AxulArt_169: -2977788728402376272
+      2D_Cute_Platform_ALL_by_AxulArt_17: 199885715513310009
+      2D_Cute_Platform_ALL_by_AxulArt_170: 7463222990017510323
+      2D_Cute_Platform_ALL_by_AxulArt_171: -7498135791319479630
+      2D_Cute_Platform_ALL_by_AxulArt_172: 895391034779805664
+      2D_Cute_Platform_ALL_by_AxulArt_173: -1771422103020730474
+      2D_Cute_Platform_ALL_by_AxulArt_174: -2430597389704634562
+      2D_Cute_Platform_ALL_by_AxulArt_175: 6204457467410637711
+      2D_Cute_Platform_ALL_by_AxulArt_176: 7512645837387999632
+      2D_Cute_Platform_ALL_by_AxulArt_177: 6002501483650455833
+      2D_Cute_Platform_ALL_by_AxulArt_178: -392989891012928425
+      2D_Cute_Platform_ALL_by_AxulArt_179: -8834467430507595558
+      2D_Cute_Platform_ALL_by_AxulArt_18: 7174594154613891096
+      2D_Cute_Platform_ALL_by_AxulArt_180: -805263249107462316
+      2D_Cute_Platform_ALL_by_AxulArt_181: 3810908188366160260
+      2D_Cute_Platform_ALL_by_AxulArt_182: 8302485085100788354
+      2D_Cute_Platform_ALL_by_AxulArt_183: 5831166058956130375
+      2D_Cute_Platform_ALL_by_AxulArt_184: -1843421413512979579
+      2D_Cute_Platform_ALL_by_AxulArt_185: 1092690345727067522
+      2D_Cute_Platform_ALL_by_AxulArt_186: -2958137511724000046
+      2D_Cute_Platform_ALL_by_AxulArt_187: -7446411257948976320
+      2D_Cute_Platform_ALL_by_AxulArt_188: 4751800353445048958
+      2D_Cute_Platform_ALL_by_AxulArt_189: 8198025536687246849
+      2D_Cute_Platform_ALL_by_AxulArt_19: 9064578071504673392
+      2D_Cute_Platform_ALL_by_AxulArt_190: 1356434510221907128
+      2D_Cute_Platform_ALL_by_AxulArt_191: 2718780531885756306
+      2D_Cute_Platform_ALL_by_AxulArt_192: 8537015226125407684
+      2D_Cute_Platform_ALL_by_AxulArt_193: -7736785271716731290
+      2D_Cute_Platform_ALL_by_AxulArt_194: 3562706753742718332
+      2D_Cute_Platform_ALL_by_AxulArt_195: 3069467092422194120
+      2D_Cute_Platform_ALL_by_AxulArt_196: -6739709750698684587
+      2D_Cute_Platform_ALL_by_AxulArt_197: 8702048413169681
+      2D_Cute_Platform_ALL_by_AxulArt_198: -6676107024515504413
+      2D_Cute_Platform_ALL_by_AxulArt_199: -6827335638180712786
+      2D_Cute_Platform_ALL_by_AxulArt_2: 4480719636902361178
+      2D_Cute_Platform_ALL_by_AxulArt_20: -8553459873444840989
+      2D_Cute_Platform_ALL_by_AxulArt_200: -1300623173512400368
+      2D_Cute_Platform_ALL_by_AxulArt_201: 9215123937246734129
+      2D_Cute_Platform_ALL_by_AxulArt_202: 1809527596125346098
+      2D_Cute_Platform_ALL_by_AxulArt_203: 2413033569593218123
+      2D_Cute_Platform_ALL_by_AxulArt_204: -1828584170216907385
+      2D_Cute_Platform_ALL_by_AxulArt_205: 8791270874050072003
+      2D_Cute_Platform_ALL_by_AxulArt_206: 7992927601893447570
+      2D_Cute_Platform_ALL_by_AxulArt_207: 7962543917781059600
+      2D_Cute_Platform_ALL_by_AxulArt_21: 8794521725719273289
+      2D_Cute_Platform_ALL_by_AxulArt_22: -425907531809844482
+      2D_Cute_Platform_ALL_by_AxulArt_23: -2315180965919768759
+      2D_Cute_Platform_ALL_by_AxulArt_24: 1356321343755827425
+      2D_Cute_Platform_ALL_by_AxulArt_25: 376568309766379361
+      2D_Cute_Platform_ALL_by_AxulArt_26: 5253348668378007066
+      2D_Cute_Platform_ALL_by_AxulArt_27: -5918572556136384269
+      2D_Cute_Platform_ALL_by_AxulArt_28: -1436277073118235087
+      2D_Cute_Platform_ALL_by_AxulArt_29: -311496332558741150
+      2D_Cute_Platform_ALL_by_AxulArt_3: 1910590077602075452
+      2D_Cute_Platform_ALL_by_AxulArt_30: 8013134019565475840
+      2D_Cute_Platform_ALL_by_AxulArt_31: 7195381507557049392
+      2D_Cute_Platform_ALL_by_AxulArt_32: 612244530845004377
+      2D_Cute_Platform_ALL_by_AxulArt_33: 333388842647542785
+      2D_Cute_Platform_ALL_by_AxulArt_34: 269015424830224260
+      2D_Cute_Platform_ALL_by_AxulArt_35: 6141616790900419068
+      2D_Cute_Platform_ALL_by_AxulArt_36: -8389328452890814985
+      2D_Cute_Platform_ALL_by_AxulArt_37: -1860259188371506403
+      2D_Cute_Platform_ALL_by_AxulArt_38: 1462250354881020842
+      2D_Cute_Platform_ALL_by_AxulArt_39: -4546830307685066134
+      2D_Cute_Platform_ALL_by_AxulArt_4: 4391008731669296810
+      2D_Cute_Platform_ALL_by_AxulArt_40: 575302217119725180
+      2D_Cute_Platform_ALL_by_AxulArt_41: 3973617948357177046
+      2D_Cute_Platform_ALL_by_AxulArt_42: -7424146644561642304
+      2D_Cute_Platform_ALL_by_AxulArt_43: -2325600266671262072
+      2D_Cute_Platform_ALL_by_AxulArt_44: 6617433537188073546
+      2D_Cute_Platform_ALL_by_AxulArt_45: -6469793530098542651
+      2D_Cute_Platform_ALL_by_AxulArt_46: 9100903713490854073
+      2D_Cute_Platform_ALL_by_AxulArt_47: 5257224826898725872
+      2D_Cute_Platform_ALL_by_AxulArt_48: 7274817190381729967
+      2D_Cute_Platform_ALL_by_AxulArt_49: 1282794624960093444
+      2D_Cute_Platform_ALL_by_AxulArt_5: -2880762863281162434
+      2D_Cute_Platform_ALL_by_AxulArt_50: 811330875254892881
+      2D_Cute_Platform_ALL_by_AxulArt_51: 9081130871560285686
+      2D_Cute_Platform_ALL_by_AxulArt_52: 4126187265030565332
+      2D_Cute_Platform_ALL_by_AxulArt_53: -5654119940582647710
+      2D_Cute_Platform_ALL_by_AxulArt_54: 8970230985281297808
+      2D_Cute_Platform_ALL_by_AxulArt_55: 7240913291277754773
+      2D_Cute_Platform_ALL_by_AxulArt_56: -9127244690680310668
+      2D_Cute_Platform_ALL_by_AxulArt_57: 5932540884746554781
+      2D_Cute_Platform_ALL_by_AxulArt_58: -6063896742032570762
+      2D_Cute_Platform_ALL_by_AxulArt_59: 6100476998306612964
+      2D_Cute_Platform_ALL_by_AxulArt_6: -2691891775133863367
+      2D_Cute_Platform_ALL_by_AxulArt_60: 4101679555127070854
+      2D_Cute_Platform_ALL_by_AxulArt_61: -3043559483814194222
+      2D_Cute_Platform_ALL_by_AxulArt_62: -2467984096060202199
+      2D_Cute_Platform_ALL_by_AxulArt_63: -4981654687264480699
+      2D_Cute_Platform_ALL_by_AxulArt_64: 8413353891043534516
+      2D_Cute_Platform_ALL_by_AxulArt_65: 2392406747041051498
+      2D_Cute_Platform_ALL_by_AxulArt_66: 711685093331093533
+      2D_Cute_Platform_ALL_by_AxulArt_67: 7074154710248523207
+      2D_Cute_Platform_ALL_by_AxulArt_68: 7940859210300175175
+      2D_Cute_Platform_ALL_by_AxulArt_69: 828535754913157839
+      2D_Cute_Platform_ALL_by_AxulArt_7: -1217428048074269119
+      2D_Cute_Platform_ALL_by_AxulArt_70: 3695262245411183034
+      2D_Cute_Platform_ALL_by_AxulArt_71: 2386994921566100454
+      2D_Cute_Platform_ALL_by_AxulArt_72: 7857544629354792651
+      2D_Cute_Platform_ALL_by_AxulArt_73: 3990982660586947944
+      2D_Cute_Platform_ALL_by_AxulArt_74: 5360468385987305857
+      2D_Cute_Platform_ALL_by_AxulArt_75: 4587145455671365114
+      2D_Cute_Platform_ALL_by_AxulArt_76: 1620820597238876425
+      2D_Cute_Platform_ALL_by_AxulArt_77: -8563911372395080243
+      2D_Cute_Platform_ALL_by_AxulArt_78: 6915149144921961420
+      2D_Cute_Platform_ALL_by_AxulArt_79: 7366277380641010127
+      2D_Cute_Platform_ALL_by_AxulArt_8: -8594748235730622968
+      2D_Cute_Platform_ALL_by_AxulArt_80: -2181796936519080823
+      2D_Cute_Platform_ALL_by_AxulArt_81: -449804515021787259
+      2D_Cute_Platform_ALL_by_AxulArt_82: -4351389534252096324
+      2D_Cute_Platform_ALL_by_AxulArt_83: 4514067179360805843
+      2D_Cute_Platform_ALL_by_AxulArt_84: 6434899906105304454
+      2D_Cute_Platform_ALL_by_AxulArt_85: 7726264378022630589
+      2D_Cute_Platform_ALL_by_AxulArt_86: 1852620737915607738
+      2D_Cute_Platform_ALL_by_AxulArt_87: -5268751246986186121
+      2D_Cute_Platform_ALL_by_AxulArt_88: 7746197051504294602
+      2D_Cute_Platform_ALL_by_AxulArt_89: 2308679830611624513
+      2D_Cute_Platform_ALL_by_AxulArt_9: -1580123869540944222
+      2D_Cute_Platform_ALL_by_AxulArt_90: 5613647637141713051
+      2D_Cute_Platform_ALL_by_AxulArt_91: -5025576392657824147
+      2D_Cute_Platform_ALL_by_AxulArt_92: -2651246533129673074
+      2D_Cute_Platform_ALL_by_AxulArt_93: -5658670122010323000
+      2D_Cute_Platform_ALL_by_AxulArt_94: -4643607909066307536
+      2D_Cute_Platform_ALL_by_AxulArt_95: 7144578157809944495
+      2D_Cute_Platform_ALL_by_AxulArt_96: 2508482901268140991
+      2D_Cute_Platform_ALL_by_AxulArt_97: 1494040978675436403
+      2D_Cute_Platform_ALL_by_AxulArt_98: -408130085822615595
+      2D_Cute_Platform_ALL_by_AxulArt_99: 874192023311529386
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

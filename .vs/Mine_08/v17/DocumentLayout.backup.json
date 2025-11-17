@@ -1,0 +1,897 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unitysave\\Mine_08\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\worldsavesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\worldsavesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|d:\\unitysave\\mine_08\\assets\\script\\gamebootstrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gamebootstrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\movecontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\movecontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\savegamebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\savegamebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\savemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\savemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\dragpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\dragpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\blocktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\blocktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\terrariaminingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\terrariaminingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitysave\\Mine_08\\Assets\\Script\\SaveSlotUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\SaveSlotUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitysave\\Mine_08\\Assets\\Script\\TileBreakerWithHP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\TileBreakerWithHP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitysave\\Mine_08\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitysave\\Mine_08\\Assets\\Script\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\mapconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\mapconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\shopitemui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\shopitemui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\shoppanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\shoppanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\tiletolootmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tiletolootmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\torchbuttonui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\torchbuttonui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\tilebreaker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tilebreaker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\tilebreakerwithoverlay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tilebreakerwithoverlay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\playerwallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playerwallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\shopsummonconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\shopsummonconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxeupgradepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxeupgradepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxedefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxedefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\itemdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\itemdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxeminerswing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxeminerswing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxedurabilitybar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxedurabilitybar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\itemstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\itemstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\inventoryslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\inventoryslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\inventoryui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\inventoryui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\onoff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\onoff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\lootsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\lootsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\oredef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\oredef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\layerdef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\layerdef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxerotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxerotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxeminingbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxeminingbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\pickaxeaimandbob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pickaxeaimandbob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\simplejoystickminimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\simplejoystickminimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\itempickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\itempickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\trashbin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\trashbin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\slotdraghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\slotdraghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\blocklootdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\blocklootdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\script\\dynamicjoystick_noshift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\dynamicjoystick_noshift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\joystick pack\\scripts\\joysticks\\variablejoystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\joystick pack\\scripts\\joysticks\\variablejoystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\joystick pack\\examples\\joysticksetterexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\joystick pack\\examples\\joysticksetterexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\joystick pack\\scripts\\joysticks\\dynamicjoystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\joystick pack\\scripts\\joysticks\\dynamicjoystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|D:\\unitysave\\Mine_08\\assets\\joystick pack\\examples\\joystickplayerexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C1E014-E73B-81D6-5499-B504E14FC4E7}|Assembly-CSharp.csproj|solutionrelative:assets\\joystick pack\\examples\\joystickplayerexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitysave\\Mine_08\\Assets\\Script\\HomeSavePanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\HomeSavePanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 242,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameBootstrap.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\GameBootstrap.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\GameBootstrap.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\GameBootstrap.cs",
+              "RelativeToolTip": "Assets\\Script\\GameBootstrap.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAiwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:30:58.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorldSaveSystem.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\WorldSaveSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\WorldSaveSystem.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\WorldSaveSystem.cs",
+              "RelativeToolTip": "Assets\\Script\\WorldSaveSystem.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAiwLsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:33:21.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SaveGameButton.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\SaveGameButton.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SaveGameButton.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\SaveGameButton.cs",
+              "RelativeToolTip": "Assets\\Script\\SaveGameButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:34:39.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ShopPanel.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\ShopPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ShopPanel.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\ShopPanel.cs",
+              "RelativeToolTip": "Assets\\Script\\ShopPanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:45:01.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TorchButtonUI.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\TorchButtonUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TorchButtonUI.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\TorchButtonUI.cs",
+              "RelativeToolTip": "Assets\\Script\\TorchButtonUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:44:58.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TerrariaMiningController.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\TerrariaMiningController.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TerrariaMiningController.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\TerrariaMiningController.cs",
+              "RelativeToolTip": "Assets\\Script\\TerrariaMiningController.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAUwL0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T14:21:38.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "test.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\test.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\test.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\test.cs",
+              "RelativeToolTip": "Assets\\Script\\test.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T07:41:59.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlockType.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\BlockType.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BlockType.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\BlockType.cs",
+              "RelativeToolTip": "Assets\\Script\\BlockType.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T14:39:14.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DragPayload.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\DragPayload.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\DragPayload.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\DragPayload.cs",
+              "RelativeToolTip": "Assets\\Script\\DragPayload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T09:33:27.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MoveControler.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\MoveControler.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MoveControler.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\MoveControler.cs",
+              "RelativeToolTip": "Assets\\Script\\MoveControler.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAIwG0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:11:50.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ShopItemUI.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\ShopItemUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ShopItemUI.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\ShopItemUI.cs",
+              "RelativeToolTip": "Assets\\Script\\ShopItemUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:45:02.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SaveManager.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\SaveManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SaveManager.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\SaveManager.cs",
+              "RelativeToolTip": "Assets\\Script\\SaveManager.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:34:08.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "HomeSavePanel.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\HomeSavePanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\HomeSavePanel.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\HomeSavePanel.cs",
+              "RelativeToolTip": "Assets\\Script\\HomeSavePanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:02:23.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SaveSlotUI.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\SaveSlotUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SaveSlotUI.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\SaveSlotUI.cs",
+              "RelativeToolTip": "Assets\\Script\\SaveSlotUI.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:02:47.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Image.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Image.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Image.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Image.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T09:36:33.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TileBreakerWithHP.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\TileBreakerWithHP.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TileBreakerWithHP.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\TileBreakerWithHP.cs",
+              "RelativeToolTip": "Assets\\Script\\TileBreakerWithHP.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T14:40:04.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PickaxeDatabase.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeDatabase.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeDatabase.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeDatabase.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeDatabase.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:58:23.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PickaxeService.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeService.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeService.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeService.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAcwHoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:21:44.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MapConfig.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\MapConfig.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MapConfig.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\MapConfig.cs",
+              "RelativeToolTip": "Assets\\Script\\MapConfig.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:43:40.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PickaxeDefinition.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeDefinition.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeDefinition.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeDefinition.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeDefinition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:13:05.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MapGenerator.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\MapGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MapGenerator.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\MapGenerator.cs",
+              "RelativeToolTip": "Assets\\Script\\MapGenerator.cs",
+              "ViewState": "AgIAACUBAAAAAAAAAAA0wDwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:44:27.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TileToLootMap.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\TileToLootMap.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TileToLootMap.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\TileToLootMap.cs",
+              "RelativeToolTip": "Assets\\Script\\TileToLootMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:24:00.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TileBreakerWithOverlay.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\TileBreakerWithOverlay.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TileBreakerWithOverlay.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\TileBreakerWithOverlay.cs",
+              "RelativeToolTip": "Assets\\Script\\TileBreakerWithOverlay.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAswIQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T14:33:58.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TileBreaker.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\TileBreaker.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TileBreaker.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\TileBreaker.cs",
+              "RelativeToolTip": "Assets\\Script\\TileBreaker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T14:32:01.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ItemDefinition.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\ItemDefinition.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ItemDefinition.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\ItemDefinition.cs",
+              "RelativeToolTip": "Assets\\Script\\ItemDefinition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T09:31:41.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PlayerWallet.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PlayerWallet.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerWallet.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PlayerWallet.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerWallet.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:36:44.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PickaxeUpgradePanel.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeUpgradePanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeUpgradePanel.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeUpgradePanel.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeUpgradePanel.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:22:43.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ShopSummonConfig.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\ShopSummonConfig.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ShopSummonConfig.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\ShopSummonConfig.cs",
+              "RelativeToolTip": "Assets\\Script\\ShopSummonConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:13:19.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PickaxeMinerSwing.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeMinerSwing.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeMinerSwing.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeMinerSwing.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeMinerSwing.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:43:25.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PickaxeDurabilityBar.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeDurabilityBar.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeDurabilityBar.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeDurabilityBar.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeDurabilityBar.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:58:52.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PickaxeState.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeState.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeState.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeState.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:58:33.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "InventoryUI.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\InventoryUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\InventoryUI.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\InventoryUI.cs",
+              "RelativeToolTip": "Assets\\Script\\InventoryUI.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAowFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:55:51.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "InventorySlot.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\InventorySlot.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\InventorySlot.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\InventorySlot.cs",
+              "RelativeToolTip": "Assets\\Script\\InventorySlot.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:55:30.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PlayerInventory.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PlayerInventory.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerInventory.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PlayerInventory.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerInventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T16:09:39.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ItemStack.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\ItemStack.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ItemStack.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\ItemStack.cs",
+              "RelativeToolTip": "Assets\\Script\\ItemStack.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:54:54.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\Inventory.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Inventory.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\Inventory.cs",
+              "RelativeToolTip": "Assets\\Script\\Inventory.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAiwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:55:43.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OnOff.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\OnOff.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\OnOff.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\OnOff.cs",
+              "RelativeToolTip": "Assets\\Script\\OnOff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:48:05.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PickaxeRotator.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeRotator.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeRotator.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeRotator.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeRotator.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:45:30.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LootSystem.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\LootSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LootSystem.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\LootSystem.cs",
+              "RelativeToolTip": "Assets\\Script\\LootSystem.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAiwMQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:23:06.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PickaxeAimAndBob.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeAimAndBob.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeAimAndBob.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeAimAndBob.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeAimAndBob.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:37:07.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "OreDef.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\OreDef.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\OreDef.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\OreDef.cs",
+              "RelativeToolTip": "Assets\\Script\\OreDef.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:43:21.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PickaxeMiningBridge.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeMiningBridge.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PickaxeMiningBridge.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\PickaxeMiningBridge.cs",
+              "RelativeToolTip": "Assets\\Script\\PickaxeMiningBridge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T07:35:07.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LayerDef.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\LayerDef.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LayerDef.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\LayerDef.cs",
+              "RelativeToolTip": "Assets\\Script\\LayerDef.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:48:06.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SimpleJoystickMinimal.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\SimpleJoystickMinimal.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SimpleJoystickMinimal.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\SimpleJoystickMinimal.cs",
+              "RelativeToolTip": "Assets\\Script\\SimpleJoystickMinimal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:28:28.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ItemPickup.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\ItemPickup.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ItemPickup.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\ItemPickup.cs",
+              "RelativeToolTip": "Assets\\Script\\ItemPickup.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIAwwCkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:22:58.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "TrashBin.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\TrashBin.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TrashBin.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\TrashBin.cs",
+              "RelativeToolTip": "Assets\\Script\\TrashBin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T09:35:48.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SlotDragHandler.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\SlotDragHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SlotDragHandler.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\SlotDragHandler.cs",
+              "RelativeToolTip": "Assets\\Script\\SlotDragHandler.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAQwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T13:30:31.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BlockLootDefinition.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\BlockLootDefinition.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BlockLootDefinition.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\BlockLootDefinition.cs",
+              "RelativeToolTip": "Assets\\Script\\BlockLootDefinition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:24:13.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "VariableJoystick.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Joystick Pack\\Scripts\\Joysticks\\VariableJoystick.cs",
+              "RelativeDocumentMoniker": "Assets\\Joystick Pack\\Scripts\\Joysticks\\VariableJoystick.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Joystick Pack\\Scripts\\Joysticks\\VariableJoystick.cs",
+              "RelativeToolTip": "Assets\\Joystick Pack\\Scripts\\Joysticks\\VariableJoystick.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:00:21.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "JoystickPlayerExample.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Joystick Pack\\Examples\\JoystickPlayerExample.cs",
+              "RelativeDocumentMoniker": "Assets\\Joystick Pack\\Examples\\JoystickPlayerExample.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Joystick Pack\\Examples\\JoystickPlayerExample.cs",
+              "RelativeToolTip": "Assets\\Joystick Pack\\Examples\\JoystickPlayerExample.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:59:22.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DynamicJoystick_NoShift.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Script\\DynamicJoystick_NoShift.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\DynamicJoystick_NoShift.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Script\\DynamicJoystick_NoShift.cs",
+              "RelativeToolTip": "Assets\\Script\\DynamicJoystick_NoShift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:56:09.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "JoystickSetterExample.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Joystick Pack\\Examples\\JoystickSetterExample.cs",
+              "RelativeDocumentMoniker": "Assets\\Joystick Pack\\Examples\\JoystickSetterExample.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Joystick Pack\\Examples\\JoystickSetterExample.cs",
+              "RelativeToolTip": "Assets\\Joystick Pack\\Examples\\JoystickSetterExample.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwC0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:59:28.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DynamicJoystick.cs",
+              "DocumentMoniker": "D:\\unitysave\\Mine_08\\Assets\\Joystick Pack\\Scripts\\Joysticks\\DynamicJoystick.cs",
+              "RelativeDocumentMoniker": "Assets\\Joystick Pack\\Scripts\\Joysticks\\DynamicJoystick.cs",
+              "ToolTip": "D:\\unitysave\\Mine_08\\Assets\\Joystick Pack\\Scripts\\Joysticks\\DynamicJoystick.cs",
+              "RelativeToolTip": "Assets\\Joystick Pack\\Scripts\\Joysticks\\DynamicJoystick.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:51:00.247Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 16,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

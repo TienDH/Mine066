@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Item
+  - Ground
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BackgroundWall
+    uniqueID: 3977558143
+    locked: 0
+  - name: Ground
+    uniqueID: 1602992463
+    locked: 0
+  - name: Props
+    uniqueID: 3167142625
+    locked: 0
+  - name: Player/Items
+    uniqueID: 3267313435
+    locked: 0
+  - name: oracale
+    uniqueID: 637356007
+    locked: 0
+  m_RenderingLayers:
+  - Default

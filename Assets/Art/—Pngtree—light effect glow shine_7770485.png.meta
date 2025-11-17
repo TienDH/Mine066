@@ -1,0 +1,2665 @@
+fileFormatVersion: 2
+guid: 8f820f19ea0540240aa9c548a98083b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 197028674054187437
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_0"
+  - first:
+      213: 925698300699953876
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_1"
+  - first:
+      213: -6019918845163502532
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_2"
+  - first:
+      213: 2013537974832660359
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_3"
+  - first:
+      213: -922522443513561852
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_4"
+  - first:
+      213: 6526490911965887077
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_5"
+  - first:
+      213: 8695539566898403999
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_6"
+  - first:
+      213: 4922354300595561019
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_7"
+  - first:
+      213: -7123136965476008806
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_8"
+  - first:
+      213: -8745819143183600105
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_9"
+  - first:
+      213: -4153566038967836416
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_10"
+  - first:
+      213: 3099968006514279127
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_11"
+  - first:
+      213: -5582999572357307087
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_12"
+  - first:
+      213: 3843493105320315506
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_13"
+  - first:
+      213: 873631217007533054
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_14"
+  - first:
+      213: -9207411868809001077
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_15"
+  - first:
+      213: -1384005319302344009
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_16"
+  - first:
+      213: 5487534423648988771
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_17"
+  - first:
+      213: -209930759456517981
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_18"
+  - first:
+      213: -6591142316109830565
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_19"
+  - first:
+      213: 3660812205728437679
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_20"
+  - first:
+      213: 5542342096208608048
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_21"
+  - first:
+      213: 4266628329676043975
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_22"
+  - first:
+      213: 3941949523046005212
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_23"
+  - first:
+      213: 7023653130352451034
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_24"
+  - first:
+      213: 2224469909455275336
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_25"
+  - first:
+      213: 2872396184640656770
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_26"
+  - first:
+      213: 3721712842273894749
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_27"
+  - first:
+      213: -7050462107530222345
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_28"
+  - first:
+      213: -6060342119459154087
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_29"
+  - first:
+      213: 4452012630712611703
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_30"
+  - first:
+      213: 761128919602417958
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_31"
+  - first:
+      213: 1848106677532009273
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_32"
+  - first:
+      213: 675864973312956111
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_33"
+  - first:
+      213: 327831400697220915
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_34"
+  - first:
+      213: -915037265486105049
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_35"
+  - first:
+      213: 3118782353747031294
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_36"
+  - first:
+      213: -7642116817539166930
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_37"
+  - first:
+      213: 3766877092850401822
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_38"
+  - first:
+      213: 4497437448370570271
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_39"
+  - first:
+      213: -7031192334391789611
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_40"
+  - first:
+      213: 5008937296330063032
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_41"
+  - first:
+      213: -4933677888658155614
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_42"
+  - first:
+      213: 838836669243627248
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_43"
+  - first:
+      213: 8977820099640517649
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_44"
+  - first:
+      213: 7346387290424861249
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_45"
+  - first:
+      213: -9164281828789520881
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_46"
+  - first:
+      213: -4614849954304169730
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_47"
+  - first:
+      213: -6477996785967946458
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_48"
+  - first:
+      213: -3921254032759200935
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_49"
+  - first:
+      213: 7878280992208804695
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_50"
+  - first:
+      213: 5257362387297611465
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_51"
+  - first:
+      213: -4888359165031742890
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_52"
+  - first:
+      213: -1399750205892828143
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_53"
+  - first:
+      213: -5962336556036307324
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_54"
+  - first:
+      213: -5819692743384587604
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_55"
+  - first:
+      213: -3765149930383182609
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_56"
+  - first:
+      213: 2965323657305813917
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_57"
+  - first:
+      213: -8414991940225007790
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_58"
+  - first:
+      213: 8184916598997381065
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_59"
+  - first:
+      213: -2096425949921098105
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_60"
+  - first:
+      213: 684883655062713484
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_61"
+  - first:
+      213: -2619732308155086537
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_62"
+  - first:
+      213: 8061692461462359104
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_63"
+  - first:
+      213: 754757154026413869
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_64"
+  - first:
+      213: 683876307193814566
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_65"
+  - first:
+      213: -7691410128157569158
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_66"
+  - first:
+      213: -8308681693700063390
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_67"
+  - first:
+      213: 4632190522957145295
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_68"
+  - first:
+      213: -4018653287319325223
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_69"
+  - first:
+      213: 1046961855751205626
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_70"
+  - first:
+      213: 1284814749677971176
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_71"
+  - first:
+      213: -939467300449670359
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_72"
+  - first:
+      213: -2185097767326073772
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_73"
+  - first:
+      213: 8697996723000442972
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_74"
+  - first:
+      213: 4289238703737583242
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_75"
+  - first:
+      213: 2022602810834403636
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_76"
+  - first:
+      213: 3046794473834424509
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_77"
+  - first:
+      213: 3206323310469985860
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_78"
+  - first:
+      213: -3522206262043197940
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_79"
+  - first:
+      213: 7530157729083347212
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_80"
+  - first:
+      213: -2060224461131256651
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_81"
+  - first:
+      213: -1732001801995504702
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_82"
+  - first:
+      213: -7332953636039281136
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_83"
+  - first:
+      213: 3771120152559725392
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_84"
+  - first:
+      213: 167306408850444951
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_85"
+  - first:
+      213: 6931984856126184855
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_86"
+  - first:
+      213: 8993153733812923208
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_87"
+  - first:
+      213: -1405358823984127880
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_88"
+  - first:
+      213: 3541677531129018925
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_89"
+  - first:
+      213: -6893423249223936806
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_90"
+  - first:
+      213: 1684190289972575802
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_91"
+  - first:
+      213: -6417367867475041961
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_92"
+  - first:
+      213: -5496454963839168361
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_93"
+  - first:
+      213: -3841742137637753691
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_94"
+  - first:
+      213: 1045436212140131782
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_95"
+  - first:
+      213: 8420913390055247596
+    second: "\u2014Pngtree\u2014light effect glow shine_7770485_96"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3000
+        height: 3000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9e09ff88cfbb200800000000000000
+      internalID: 197028674054187437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_1"
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 2966
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da476e23bdb8dc00800000000000000
+      internalID: 925698300699953876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_2"
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 2947
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34895984b3f47ca0800000000000000
+      internalID: -6019918845163502532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_3"
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 2898
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ff8a3be1681fb10800000000000000
+      internalID: 2013537974832660359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_4"
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 2903
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d7c01b9ba8233f0800000000000000
+      internalID: -922522443513561852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_5"
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 2892
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56aba85d7e0c29a50800000000000000
+      internalID: 6526490911965887077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_6"
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 2877
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a55574a23cca870800000000000000
+      internalID: 8695539566898403999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_7"
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 2881
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b326d991827bf4440800000000000000
+      internalID: 4922354300595561019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_8"
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 2868
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c395e7ba8852d90800000000000000
+      internalID: -7123136965476008806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_9"
+      rect:
+        serializedVersion: 2
+        x: 2343
+        y: 2867
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716fabc93db90a680800000000000000
+      internalID: -8745819143183600105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_10"
+      rect:
+        serializedVersion: 2
+        x: 2873
+        y: 2494
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0012230b1b19b56c0800000000000000
+      internalID: -4153566038967836416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_11"
+      rect:
+        serializedVersion: 2
+        x: 2797
+        y: 2485
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d20c534a7c450b20800000000000000
+      internalID: 3099968006514279127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_12"
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 2376
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1352c7c08733582b0800000000000000
+      internalID: -5582999572357307087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_13"
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 2363
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ac7479d94d65530800000000000000
+      internalID: 3843493105320315506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_14"
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 2352
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb1d6296f2cf1c00800000000000000
+      internalID: 873631217007533054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_15"
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 2179
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b878ce230b3b83080800000000000000
+      internalID: -9207411868809001077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_16"
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 2104
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b29bbfae760bcce0800000000000000
+      internalID: -1384005319302344009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_17"
+      rect:
+        serializedVersion: 2
+        x: 2958
+        y: 2059
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e635eeb73a72c40800000000000000
+      internalID: 5487534423648988771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_18"
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1999
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a09a27261d261df0800000000000000
+      internalID: -209930759456517981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_19"
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 1980
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b566a302cfe8784a0800000000000000
+      internalID: -6591142316109830565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_20"
+      rect:
+        serializedVersion: 2
+        x: 2828
+        y: 1972
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa59bd72e41ddc230800000000000000
+      internalID: 3660812205728437679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_21"
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1900
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b353c95ca5aec40800000000000000
+      internalID: 5542342096208608048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_22"
+      rect:
+        serializedVersion: 2
+        x: 2845
+        y: 1893
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c675fa3cdb163b30800000000000000
+      internalID: 4266628329676043975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_23"
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1872
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd97da3b43e94b630800000000000000
+      internalID: 3941949523046005212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_24"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1848
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addd7342f47097160800000000000000
+      internalID: 7023653130352451034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_25"
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1808
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84580aec897eede10800000000000000
+      internalID: 2224469909455275336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_26"
+      rect:
+        serializedVersion: 2
+        x: 2995
+        y: 1788
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28591bf7c1dccd720800000000000000
+      internalID: 2872396184640656770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_27"
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1762
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51bebf8c1e26a330800000000000000
+      internalID: 3721712842273894749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_28"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1724
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f42f42711ab72e90800000000000000
+      internalID: -7050462107530222345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_29"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1727
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9579c4093f655eba0800000000000000
+      internalID: -6060342119459154087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_30"
+      rect:
+        serializedVersion: 2
+        x: 2841
+        y: 1699
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7737d2d56e9b8cd30800000000000000
+      internalID: 4452012630712611703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_31"
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1668
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621dd2148b2109a00800000000000000
+      internalID: 761128919602417958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_32"
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1655
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933a2554b3bc5a910800000000000000
+      internalID: 1848106677532009273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_33"
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 1517
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc69272cc97216900800000000000000
+      internalID: 675864973312956111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_34"
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 1514
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fc6c80ce0bc8400800000000000000
+      internalID: 327831400697220915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_35"
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 1506
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726b47284722d43f0800000000000000
+      internalID: -915037265486105049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_36"
+      rect:
+        serializedVersion: 2
+        x: 2793
+        y: 1493
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef439d6d604284b20800000000000000
+      internalID: 3118782353747031294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_37"
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1365
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d0a8e7e3fb1f590800000000000000
+      internalID: -7642116817539166930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_38"
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1360
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1287e712c2a64430800000000000000
+      internalID: 3766877092850401822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_39"
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1327
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14caa5e78b1a6e30800000000000000
+      internalID: 4497437448370570271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_40"
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 1309
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7b02123df2c6e90800000000000000
+      internalID: -7031192334391789611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_41"
+      rect:
+        serializedVersion: 2
+        x: 2957
+        y: 1297
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc75f9bee1538540800000000000000
+      internalID: 5008937296330063032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_42"
+      rect:
+        serializedVersion: 2
+        x: 2833
+        y: 1271
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7d45a991e088bb0800000000000000
+      internalID: -4933677888658155614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_43"
+      rect:
+        serializedVersion: 2
+        x: 2783
+        y: 1247
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f696de918524ab00800000000000000
+      internalID: 838836669243627248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_44"
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1230
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1146f6860df979c70800000000000000
+      internalID: 8977820099640517649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_45"
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1220
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142e73c515c93f560800000000000000
+      internalID: 7346387290424861249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_46"
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06fe6d2b3ee1d080800000000000000
+      internalID: -9164281828789520881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_47"
+      rect:
+        serializedVersion: 2
+        x: 2874
+        y: 1168
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8e8f5ca62c4ffb0800000000000000
+      internalID: -4614849954304169730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_48"
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1157
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625224cbe388916a0800000000000000
+      internalID: -6477996785967946458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_49"
+      rect:
+        serializedVersion: 2
+        x: 2808
+        y: 1140
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953e15f9b38e499c0800000000000000
+      internalID: -3921254032759200935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_50"
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 1141
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b515d42d6455d60800000000000000
+      internalID: 7878280992208804695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_51"
+      rect:
+        serializedVersion: 2
+        x: 2761
+        y: 1101
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ceaf5e8c37e5f840800000000000000
+      internalID: 5257362387297611465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_52"
+      rect:
+        serializedVersion: 2
+        x: 2848
+        y: 1101
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65202c13d3f092cb0800000000000000
+      internalID: -4888359165031742890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_53"
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1090
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1146a7b9a96139ce0800000000000000
+      internalID: -1399750205892828143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_54"
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1069
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486412afd76814da0800000000000000
+      internalID: -5962336556036307324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_55"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1027
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2a4a0b84c4c3fa0800000000000000
+      internalID: -5819692743384587604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_56"
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1017
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe47c6146108fbbc0800000000000000
+      internalID: -3765149930383182609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_57"
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1019
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9376c5c722f62920800000000000000
+      internalID: 2965323657305813917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_58"
+      rect:
+        serializedVersion: 2
+        x: 2791
+        y: 998
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ffc173a61f73b80800000000000000
+      internalID: -8414991940225007790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_59"
+      rect:
+        serializedVersion: 2
+        x: 2922
+        y: 995
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfef6ff74aa69170800000000000000
+      internalID: 8184916598997381065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_60"
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 951
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786ca05b4bff7e2e0800000000000000
+      internalID: -2096425949921098105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_61"
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 954
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84fb7c3e02318900800000000000000
+      internalID: 684883655062713484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_62"
+      rect:
+        serializedVersion: 2
+        x: 2751
+        y: 896
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7394dcd7857d4abd0800000000000000
+      internalID: -2619732308155086537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_63"
+      rect:
+        serializedVersion: 2
+        x: 2754
+        y: 904
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c88edb492e0ef60800000000000000
+      internalID: 8061692461462359104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_64"
+      rect:
+        serializedVersion: 2
+        x: 2751
+        y: 884
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fdd69f1af697a00800000000000000
+      internalID: 754757154026413869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_65"
+      rect:
+        serializedVersion: 2
+        x: 2756
+        y: 891
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ed798c0ed9d7900800000000000000
+      internalID: 683876307193814566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_66"
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 862
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f83514d3f924590800000000000000
+      internalID: -7691410128157569158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_67"
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 868
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f77375502a1bc80800000000000000
+      internalID: -8308681693700063390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_68"
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 865
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4aaccfcb8d84040800000000000000
+      internalID: 4632190522957145295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_69"
+      rect:
+        serializedVersion: 2
+        x: 2756
+        y: 866
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d530ed7020ea38c0800000000000000
+      internalID: -4018653287319325223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_70"
+      rect:
+        serializedVersion: 2
+        x: 2817
+        y: 858
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af23f61c24e878e00800000000000000
+      internalID: 1046961855751205626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_71"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 806
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6ecb4253494d110800000000000000
+      internalID: 1284814749677971176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_72"
+      rect:
+        serializedVersion: 2
+        x: 2838
+        y: 780
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b2a9eb77756f2f0800000000000000
+      internalID: -939467300449670359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_73"
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 692
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cb7036829fca1e0800000000000000
+      internalID: -2185097767326073772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_74"
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 671
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5004f38fed75b870800000000000000
+      internalID: 8697996723000442972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_75"
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 662
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86b22d20ef668b30800000000000000
+      internalID: 4289238703737583242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_76"
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 619
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431cd7d4a8ab11c10800000000000000
+      internalID: 2022602810834403636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_77"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 621
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8268c6e63684a20800000000000000
+      internalID: 3046794473834424509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_78"
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 560
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4463e9320162f7c20800000000000000
+      internalID: 3206323310469985860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_79"
+      rect:
+        serializedVersion: 2
+        x: 2145
+        y: 158
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e324de01c9e1fc0800000000000000
+      internalID: -3522206262043197940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_80"
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 158
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01dca0ee8e708860800000000000000
+      internalID: 7530157729083347212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_81"
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 154
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc63b4a4cc9863e0800000000000000
+      internalID: -2060224461131256651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_82"
+      rect:
+        serializedVersion: 2
+        x: 2444
+        y: 154
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3b8b1a981b6f7e0800000000000000
+      internalID: -1732001801995504702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_83"
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0163879058d1c3a90800000000000000
+      internalID: -7332953636039281136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_84"
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 135
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ba3aa6cc5b55430800000000000000
+      internalID: 3771120152559725392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_85"
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 135
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7925d2cda44625200800000000000000
+      internalID: 167306408850444951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_86"
+      rect:
+        serializedVersion: 2
+        x: 2264
+        y: 131
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dd9c9df7b533060800000000000000
+      internalID: 6931984856126184855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_87"
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 105
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ba5625ca91ecc70800000000000000
+      internalID: 8993153733812923208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_88"
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 75
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870277278992f7ce0800000000000000
+      internalID: -1405358823984127880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_89"
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 83
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a7def23f0962130800000000000000
+      internalID: 3541677531129018925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_90"
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 79
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad49697e314a550a0800000000000000
+      internalID: -6893423249223936806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_91"
+      rect:
+        serializedVersion: 2
+        x: 2437
+        y: 84
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e3aff35227f5710800000000000000
+      internalID: 1684190289972575802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_92"
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 56
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751e42adcede0f6a0800000000000000
+      internalID: -6417367867475041961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_93"
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7901f64f45ba8b3b0800000000000000
+      internalID: -5496454963839168361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_94"
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 35
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aca37751e36faac0800000000000000
+      internalID: -3841742137637753691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_95"
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 26
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c541fb22b2228e00800000000000000
+      internalID: 1045436212140131782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014light effect glow shine_7770485_96"
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceec292cc181dd470800000000000000
+      internalID: 8420913390055247596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e8db561c0832e5944b69dc047587747d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u2014Pngtree\u2014light effect glow shine_7770485_0": 197028674054187437
+      "\u2014Pngtree\u2014light effect glow shine_7770485_1": 925698300699953876
+      "\u2014Pngtree\u2014light effect glow shine_7770485_10": -4153566038967836416
+      "\u2014Pngtree\u2014light effect glow shine_7770485_11": 3099968006514279127
+      "\u2014Pngtree\u2014light effect glow shine_7770485_12": -5582999572357307087
+      "\u2014Pngtree\u2014light effect glow shine_7770485_13": 3843493105320315506
+      "\u2014Pngtree\u2014light effect glow shine_7770485_14": 873631217007533054
+      "\u2014Pngtree\u2014light effect glow shine_7770485_15": -9207411868809001077
+      "\u2014Pngtree\u2014light effect glow shine_7770485_16": -1384005319302344009
+      "\u2014Pngtree\u2014light effect glow shine_7770485_17": 5487534423648988771
+      "\u2014Pngtree\u2014light effect glow shine_7770485_18": -209930759456517981
+      "\u2014Pngtree\u2014light effect glow shine_7770485_19": -6591142316109830565
+      "\u2014Pngtree\u2014light effect glow shine_7770485_2": -6019918845163502532
+      "\u2014Pngtree\u2014light effect glow shine_7770485_20": 3660812205728437679
+      "\u2014Pngtree\u2014light effect glow shine_7770485_21": 5542342096208608048
+      "\u2014Pngtree\u2014light effect glow shine_7770485_22": 4266628329676043975
+      "\u2014Pngtree\u2014light effect glow shine_7770485_23": 3941949523046005212
+      "\u2014Pngtree\u2014light effect glow shine_7770485_24": 7023653130352451034
+      "\u2014Pngtree\u2014light effect glow shine_7770485_25": 2224469909455275336
+      "\u2014Pngtree\u2014light effect glow shine_7770485_26": 2872396184640656770
+      "\u2014Pngtree\u2014light effect glow shine_7770485_27": 3721712842273894749
+      "\u2014Pngtree\u2014light effect glow shine_7770485_28": -7050462107530222345
+      "\u2014Pngtree\u2014light effect glow shine_7770485_29": -6060342119459154087
+      "\u2014Pngtree\u2014light effect glow shine_7770485_3": 2013537974832660359
+      "\u2014Pngtree\u2014light effect glow shine_7770485_30": 4452012630712611703
+      "\u2014Pngtree\u2014light effect glow shine_7770485_31": 761128919602417958
+      "\u2014Pngtree\u2014light effect glow shine_7770485_32": 1848106677532009273
+      "\u2014Pngtree\u2014light effect glow shine_7770485_33": 675864973312956111
+      "\u2014Pngtree\u2014light effect glow shine_7770485_34": 327831400697220915
+      "\u2014Pngtree\u2014light effect glow shine_7770485_35": -915037265486105049
+      "\u2014Pngtree\u2014light effect glow shine_7770485_36": 3118782353747031294
+      "\u2014Pngtree\u2014light effect glow shine_7770485_37": -7642116817539166930
+      "\u2014Pngtree\u2014light effect glow shine_7770485_38": 3766877092850401822
+      "\u2014Pngtree\u2014light effect glow shine_7770485_39": 4497437448370570271
+      "\u2014Pngtree\u2014light effect glow shine_7770485_4": -922522443513561852
+      "\u2014Pngtree\u2014light effect glow shine_7770485_40": -7031192334391789611
+      "\u2014Pngtree\u2014light effect glow shine_7770485_41": 5008937296330063032
+      "\u2014Pngtree\u2014light effect glow shine_7770485_42": -4933677888658155614
+      "\u2014Pngtree\u2014light effect glow shine_7770485_43": 838836669243627248
+      "\u2014Pngtree\u2014light effect glow shine_7770485_44": 8977820099640517649
+      "\u2014Pngtree\u2014light effect glow shine_7770485_45": 7346387290424861249
+      "\u2014Pngtree\u2014light effect glow shine_7770485_46": -9164281828789520881
+      "\u2014Pngtree\u2014light effect glow shine_7770485_47": -4614849954304169730
+      "\u2014Pngtree\u2014light effect glow shine_7770485_48": -6477996785967946458
+      "\u2014Pngtree\u2014light effect glow shine_7770485_49": -3921254032759200935
+      "\u2014Pngtree\u2014light effect glow shine_7770485_5": 6526490911965887077
+      "\u2014Pngtree\u2014light effect glow shine_7770485_50": 7878280992208804695
+      "\u2014Pngtree\u2014light effect glow shine_7770485_51": 5257362387297611465
+      "\u2014Pngtree\u2014light effect glow shine_7770485_52": -4888359165031742890
+      "\u2014Pngtree\u2014light effect glow shine_7770485_53": -1399750205892828143
+      "\u2014Pngtree\u2014light effect glow shine_7770485_54": -5962336556036307324
+      "\u2014Pngtree\u2014light effect glow shine_7770485_55": -5819692743384587604
+      "\u2014Pngtree\u2014light effect glow shine_7770485_56": -3765149930383182609
+      "\u2014Pngtree\u2014light effect glow shine_7770485_57": 2965323657305813917
+      "\u2014Pngtree\u2014light effect glow shine_7770485_58": -8414991940225007790
+      "\u2014Pngtree\u2014light effect glow shine_7770485_59": 8184916598997381065
+      "\u2014Pngtree\u2014light effect glow shine_7770485_6": 8695539566898403999
+      "\u2014Pngtree\u2014light effect glow shine_7770485_60": -2096425949921098105
+      "\u2014Pngtree\u2014light effect glow shine_7770485_61": 684883655062713484
+      "\u2014Pngtree\u2014light effect glow shine_7770485_62": -2619732308155086537
+      "\u2014Pngtree\u2014light effect glow shine_7770485_63": 8061692461462359104
+      "\u2014Pngtree\u2014light effect glow shine_7770485_64": 754757154026413869
+      "\u2014Pngtree\u2014light effect glow shine_7770485_65": 683876307193814566
+      "\u2014Pngtree\u2014light effect glow shine_7770485_66": -7691410128157569158
+      "\u2014Pngtree\u2014light effect glow shine_7770485_67": -8308681693700063390
+      "\u2014Pngtree\u2014light effect glow shine_7770485_68": 4632190522957145295
+      "\u2014Pngtree\u2014light effect glow shine_7770485_69": -4018653287319325223
+      "\u2014Pngtree\u2014light effect glow shine_7770485_7": 4922354300595561019
+      "\u2014Pngtree\u2014light effect glow shine_7770485_70": 1046961855751205626
+      "\u2014Pngtree\u2014light effect glow shine_7770485_71": 1284814749677971176
+      "\u2014Pngtree\u2014light effect glow shine_7770485_72": -939467300449670359
+      "\u2014Pngtree\u2014light effect glow shine_7770485_73": -2185097767326073772
+      "\u2014Pngtree\u2014light effect glow shine_7770485_74": 8697996723000442972
+      "\u2014Pngtree\u2014light effect glow shine_7770485_75": 4289238703737583242
+      "\u2014Pngtree\u2014light effect glow shine_7770485_76": 2022602810834403636
+      "\u2014Pngtree\u2014light effect glow shine_7770485_77": 3046794473834424509
+      "\u2014Pngtree\u2014light effect glow shine_7770485_78": 3206323310469985860
+      "\u2014Pngtree\u2014light effect glow shine_7770485_79": -3522206262043197940
+      "\u2014Pngtree\u2014light effect glow shine_7770485_8": -7123136965476008806
+      "\u2014Pngtree\u2014light effect glow shine_7770485_80": 7530157729083347212
+      "\u2014Pngtree\u2014light effect glow shine_7770485_81": -2060224461131256651
+      "\u2014Pngtree\u2014light effect glow shine_7770485_82": -1732001801995504702
+      "\u2014Pngtree\u2014light effect glow shine_7770485_83": -7332953636039281136
+      "\u2014Pngtree\u2014light effect glow shine_7770485_84": 3771120152559725392
+      "\u2014Pngtree\u2014light effect glow shine_7770485_85": 167306408850444951
+      "\u2014Pngtree\u2014light effect glow shine_7770485_86": 6931984856126184855
+      "\u2014Pngtree\u2014light effect glow shine_7770485_87": 8993153733812923208
+      "\u2014Pngtree\u2014light effect glow shine_7770485_88": -1405358823984127880
+      "\u2014Pngtree\u2014light effect glow shine_7770485_89": 3541677531129018925
+      "\u2014Pngtree\u2014light effect glow shine_7770485_9": -8745819143183600105
+      "\u2014Pngtree\u2014light effect glow shine_7770485_90": -6893423249223936806
+      "\u2014Pngtree\u2014light effect glow shine_7770485_91": 1684190289972575802
+      "\u2014Pngtree\u2014light effect glow shine_7770485_92": -6417367867475041961
+      "\u2014Pngtree\u2014light effect glow shine_7770485_93": -5496454963839168361
+      "\u2014Pngtree\u2014light effect glow shine_7770485_94": -3841742137637753691
+      "\u2014Pngtree\u2014light effect glow shine_7770485_95": 1045436212140131782
+      "\u2014Pngtree\u2014light effect glow shine_7770485_96": 8420913390055247596
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
