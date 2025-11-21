@@ -52,22 +52,33 @@ public class MoveControler : MonoBehaviour
 
     void Update()
     {
-        // 1) Input ngang
-        horizontal = joystick.Horizontal;
+        // 1) Input ngang từ joystick
+        float joy = joystick != null ? joystick.Horizontal : 0f;
 
-        // 2) Ghi nhận thời điểm bấm nhảy (buffer)
-        
-           
+        // 2) Input ngang từ bàn phím (A/D, <- ->)
+        float kb = 0f;
+        if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow)) kb -= 1f;
+        if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow)) kb += 1f;
 
-        // 3) Flip theo hướng di chuyển
+        // Kết hợp hai nguồn input, clamp về [-1,1]
+        horizontal = Mathf.Clamp(joy + kb, -1f, 1f);
+
+        // 3) Nhận input nhảy từ phím Space (buffer)
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            jump();
+        }
+
+        // 4) Flip theo hướng di chuyển
         if (horizontal > 0f && !facingRight) Flip();
         else if (horizontal < 0f && facingRight) Flip();
 
-        // 4) Animator
+        // 5) Animator - đảm bảo cả 2 SetBool chạy
         if (animator)
+        {
             animator.SetBool("iswalk", Mathf.Abs(rb.linearVelocity.x) > 0.01f);
             animator.SetBool("isjump", !IsGrounded());
-            
+        }
     }
 
     void FixedUpdate()
@@ -86,7 +97,6 @@ public class MoveControler : MonoBehaviour
         if (canUseBuffer && coyoteOk)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
-            
             lastJumpPressedTime = -999f; // reset buffer
         }
     }
@@ -109,7 +119,8 @@ public class MoveControler : MonoBehaviour
 
     public void jump()
     {
-        lastJumpPressedTime = Time.time;   
+        // Ghi nhận thời điểm bấm nhảy (dùng cho jump buffer)
+        lastJumpPressedTime = Time.time;
     }
 
     void OnDrawGizmosSelected()

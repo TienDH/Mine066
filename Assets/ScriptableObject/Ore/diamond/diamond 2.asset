@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   tile: {fileID: 11400000, guid: 834fbc77f6f8dfa4ba26812ac909ed99, type: 2}
   minDepth: -316
-  maxDepth: -400
-  seedChancePerTile: 0.0005
+  maxDepth: -416
+  seedChancePerTile: 0.05
   veinSizeMin: 1
   veinSizeMax: 1
   branchChance: 0.45

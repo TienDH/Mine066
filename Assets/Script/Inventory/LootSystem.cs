@@ -90,16 +90,24 @@ public class LootSystem : MonoBehaviour
 
     /// Spawn trực tiếp 1 loại item với số lượng amount tại vị trí centerPos.
     /// Tự tách theo maxStack của item (99, v.v.) thành nhiều pickup nếu cần.
+    /// Spawn trực tiếp 1 loại item với số lượng amount tại vị trí centerPos.
+    /// SỬA ĐỔI: Spawn từng cục riêng lẻ thay vì gộp lại.
     public void SpawnItem(ItemDefinition item, int amount, Vector3 centerPos)
     {
         if (!pickupPrefab || !item || amount <= 0) return;
 
-        int max = Mathf.Max(1, item.maxStack);
+        // Xóa bỏ logic check maxStack để tránh việc gộp item
+        // int max = Mathf.Max(1, item.maxStack); // <--- Dòng cũ gây ra vấn đề gộp
+
+        // Vòng lặp sẽ chạy cho đến khi hết số lượng amount
         while (amount > 0)
         {
-            int batch = Mathf.Min(max, amount);
+            // FIX: Luôn đặt batch = 1 để mỗi GameObject bắn ra chỉ đại diện cho 1 item
+            int batch = 1; 
+            
             amount -= batch;
 
+            // --- Phần spawn giữ nguyên ---
             Vector3 pos = centerPos + (Vector3)(Random.insideUnitCircle * scatterRadius);
             var p = enablePooling ? GetFromPool() : Instantiate(pickupPrefab, pos, Quaternion.identity, dropParent);
 
@@ -108,13 +116,16 @@ public class LootSystem : MonoBehaviour
             if (dropParent && p.transform.parent != dropParent) p.transform.SetParent(dropParent, false);
 
             p.gameObject.SetActive(true);
+            
+            // Khởi tạo pickup với số lượng là 1 (batch)
             p.Init(item, batch);
 
             var rb = p.GetComponent<Rigidbody2D>();
             if (rb)
             {
                 rb.linearVelocity = Vector2.zero;
-                Vector2 dir = new Vector2(Random.Range(-0.5f, 0.5f), Random.Range(upwardBias, 1f)).normalized;
+                // Random hướng nảy để các cục item bay túa ra các hướng khác nhau
+                Vector2 dir = new Vector2(Random.Range(-0.8f, 0.8f), Random.Range(upwardBias, 1f)).normalized;
                 rb.AddForce(dir * Random.Range(impulseRange.x, impulseRange.y), ForceMode2D.Impulse);
             }
 

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
   id: 100
   displayName: 
-  icon: {fileID: -1212019052, guid: 94a1d450cb501164099fc04312801232, type: 3}
+  icon: {fileID: 1795514885, guid: 256829ae55af20142b1ed84a4aa60237, type: 3}
   maxStack: 10
   type: 0
   sellPrice: 9999

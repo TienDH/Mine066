@@ -75,3 +75,5 @@ MonoBehaviour:
     tile: {fileID: 11400000, guid: 8d549cdde4e65674a853b678fe9ba2d5, type: 2}
   - id: 31
     tile: {fileID: 11400000, guid: fe90609e7b93f1e40a2806389fbf0df0, type: 2}
+  - id: 31
+    tile: {fileID: 11400000, guid: fe90609e7b93f1e40a2806389fbf0df0, type: 2}

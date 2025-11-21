@@ -64,6 +64,11 @@ public class AudioManager : MonoBehaviour
         MusicOn = on;
         PlayerPrefs.SetInt(PP_MUSIC, on ? 1 : 0);
         ApplyMusicMute();
+        // Resume music if turning back on and a clip is loaded
+        if (on && musicSource && musicSource.clip != null && !musicSource.isPlaying)
+        {
+            musicSource.Play();
+        }
         OnMusicChanged?.Invoke(on);
     }
     public void ToggleMusic() => SetMusic(!MusicOn);
@@ -85,7 +90,7 @@ public class AudioManager : MonoBehaviour
         musicSource.clip = musicClip;
         musicSource.loop = loop;
         musicSource.volume = volume;
-        ApplyMusicMute();
+        musicSource.mute = !MusicOn;  // Ensure mute is set correctly before play
         if (MusicOn) musicSource.Play();
     }
 
@@ -96,7 +101,7 @@ public class AudioManager : MonoBehaviour
         musicSource.clip = clip;
         musicSource.loop = loop;
         musicSource.volume = volume;
-        ApplyMusicMute();
+        musicSource.mute = !MusicOn;  // Ensure mute is set correctly before play
         if (clip && MusicOn) musicSource.Play();
     }
 

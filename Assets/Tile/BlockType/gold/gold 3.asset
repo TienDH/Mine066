@@ -18,6 +18,6 @@ MonoBehaviour:
   hardness: 8
   drops:
   - item: {fileID: 11400000, guid: b890981285166ea4aa26075b7c07aefc, type: 2}
-    min: 4
-    max: 9
+    min: 2
+    max: 5
     chance: 1

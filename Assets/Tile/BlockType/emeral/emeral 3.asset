@@ -19,5 +19,5 @@ MonoBehaviour:
   drops:
   - item: {fileID: 11400000, guid: b5827ad1339f79f4fb08d65ca3443db8, type: 2}
     min: 3
-    max: 8
+    max: 5
     chance: 1

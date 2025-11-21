@@ -25,8 +25,23 @@ public class EndController : MonoBehaviour
 
     void Start()
     {
+        // Subscribe to pickaxe events to lock/unlock mining when broken/repaired
         if (PickaxeService.Instance != null)
+        {
             PickaxeService.Instance.OnBroken += HandlePickaxeBroken;
+            PickaxeService.Instance.OnDurabilityChanged += HandlePickaxeDurabilityChanged;
+            PickaxeService.Instance.OnPickaxeChanged += HandlePickaxeChanged;
+        }
+
+        // If pickaxe is already broken at start, ensure mining is locked
+        if (PickaxeService.Instance != null && PickaxeService.Instance.IsBroken)
+        {
+            if (miningController)
+            {
+                miningController.StopMiningLoop();
+                miningController.enabled = false;
+            }
+        }
 
         if (winBanner) SetCanvasGroupInstant(winBanner, 0f, false, false);
         if (losePanel) SetCanvasGroupInstant(losePanel, 0f, false, false);
@@ -35,12 +50,46 @@ public class EndController : MonoBehaviour
     void OnDestroy()
     {
         if (PickaxeService.Instance != null)
+        {
             PickaxeService.Instance.OnBroken -= HandlePickaxeBroken;
+            PickaxeService.Instance.OnDurabilityChanged -= HandlePickaxeDurabilityChanged;
+            PickaxeService.Instance.OnPickaxeChanged -= HandlePickaxeChanged;
+        }
     }
 
     void HandlePickaxeBroken()
     {
-        TriggerLose_ShowHomeOnly();
+        // Lock mining when pickaxe breaks
+        if (miningController)
+        {
+            miningController.StopMiningLoop();
+            miningController.enabled = false;
+        }
+    }
+
+    void HandlePickaxeDurabilityChanged(int cur, int max)
+    {
+        if (cur > 0)
+        {
+            UnlockMiningIfNeeded();
+        }
+    }
+
+    void HandlePickaxeChanged(PickaxeDefinition def)
+    {
+        // When pickaxe is changed/equipped, if it has durability > 0, re-enable mining
+        if (PickaxeService.Instance != null && PickaxeService.Instance.CurDurability > 0)
+        {
+            UnlockMiningIfNeeded();
+        }
+    }
+
+    void UnlockMiningIfNeeded()
+    {
+        if (miningController && !miningController.enabled)
+        {
+            miningController.enabled = true;
+        }
     }
 
     // Called by mining controller when rainbow is mined

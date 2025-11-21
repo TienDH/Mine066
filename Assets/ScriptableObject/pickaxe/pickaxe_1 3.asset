@@ -15,9 +15,9 @@ MonoBehaviour:
   id: 4
   displayName: 
   icon: {fileID: 2026398567906008553, guid: be2a33b18138c7040ad698329dc869ff, type: 3}
-  basePower: 7
-  maxDurability: 160
+  basePower: 6
+  maxDurability: 130
   durabilityLossPerBlock: 1
-  repairFullCost: 200
+  repairFullCost: 180
   upgradeCost: 2500
   handSprite: {fileID: 2026398567906008553, guid: be2a33b18138c7040ad698329dc869ff, type: 3}

@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Rainbow
   m_EditorClassIdentifier: Assembly-CSharp::OreDef
   tile: {fileID: 11400000, guid: fe90609e7b93f1e40a2806389fbf0df0, type: 2}
-  minDepth: -20
-  maxDepth: -40
-  seedChancePerTile: 0.1
+  minDepth: -480
+  maxDepth: -520
+  seedChancePerTile: 0.004
   veinSizeMin: 1
   veinSizeMax: 1
   branchChance: 0.45

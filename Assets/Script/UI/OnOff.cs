@@ -1,62 +1,64 @@
 using UnityEngine;
-using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 public class OnOff : MonoBehaviour
 {
-    private bool is_On = false;
+    bool is_On = false;
 
-    [Header("Tuỳ chọn")]
-    public bool closeOnClickOutside = true; // Đóng panel khi click ra ngoài
+    [Header("UI")]
+    // Panel chính là object chứa script này ( thường là same GameObject )
+    // Overlay full-screen (click vào overlay -> đóng panel)
+    public GameObject overlay;
+    public bool autoHookOverlay = true; // tự hook Button trên overlay nếu có
+
+    // Nếu bạn vẫn muốn một nút close nhỏ bên trong panel, bạn có thể gán nó vào đây (optional)
+    public Button internalCloseButton;
+
+    void Awake()
+    {
+        // Nếu auto hook overlay: tìm Button component trên overlay và hook ClosePanel
+        if (autoHookOverlay && overlay != null)
+        {
+            Button b = overlay.GetComponent<Button>();
+            if (b != null)
+            {
+                // chỉ add listener ClosePanel (không RemoveAllListeners để tránh xóa listener khác)
+                b.onClick.AddListener(ClosePanel);
+            }
+        }
+
+        if (internalCloseButton != null)
+        {
+            internalCloseButton.onClick.RemoveListener(ClosePanel);
+            internalCloseButton.onClick.AddListener(ClosePanel);
+        }
+
+        // Khi bắt đầu, đảm bảo panel (this.gameObject) là đóng (tuỳ bạn)
+        // Không tắt `this.gameObject` ở Awake nếu bạn muốn quản lý bên ngoài.
+        if (overlay != null)
+            overlay.SetActive(false);
+    }
 
     // Gọi để bật/tắt UI (ví dụ gắn vào Button.onClick)
     public void Toggle_UI()
     {
         if (!is_On)
-        {
-            gameObject.SetActive(true);
-            is_On = true;
-        }
+            OpenPanel();
         else
-        {
-            gameObject.SetActive(false);
-            is_On = false;
-        }
+            ClosePanel();
     }
 
-    void Update()
+    public void OpenPanel()
     {
-        if (!closeOnClickOutside) return;
-        if (!is_On) return;
-
-        if (Input.GetMouseButtonDown(0))
-        {
-            if (!IsPointerOverUIElementUnderPanel(gameObject))
-            {
-                // Click bên ngoài panel -> đóng
-                gameObject.SetActive(false);
-                is_On = false;
-            }
-        }
+        gameObject.SetActive(true);
+        is_On = true;
+        if (overlay != null) overlay.SetActive(true);
     }
 
-    // Kiểm tra con trỏ hiện tại có nằm trên UI element thuộc panel này không
-    bool IsPointerOverUIElementUnderPanel(GameObject panelObj)
+    public void ClosePanel()
     {
-        if (EventSystem.current == null) return false;
-
-        PointerEventData eventDataCurrentPosition = new PointerEventData(EventSystem.current);
-        eventDataCurrentPosition.position = Input.mousePosition;
-
-        var results = new System.Collections.Generic.List<RaycastResult>();
-        EventSystem.current.RaycastAll(eventDataCurrentPosition, results);
-
-        foreach (var result in results)
-        {
-            if (result.gameObject == null) continue;
-            if (result.gameObject.transform.IsChildOf(panelObj.transform) || result.gameObject == panelObj)
-                return true;
-        }
-
-        return false;
+        gameObject.SetActive(false);
+        is_On = false;
+        if (overlay != null) overlay.SetActive(false);
     }
 }

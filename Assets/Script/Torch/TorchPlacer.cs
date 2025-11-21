@@ -33,9 +33,16 @@ public class TorchPlacer : MonoBehaviour
         if (groundTilemap.GetTile(cell) != null) return false;
         if (!backgroundTilemap.HasTile(cell)) return false;
         if (placedTorches.ContainsKey(cell)) return false;
+
+        // Nếu trừ đuốc thành công (nghĩa là còn đuốc để đặt)
         if (!TorchInventory.Instance.TryConsume(1)) return false;
 
+        // ===> THÊM DÒNG NÀY: Tắt chế độ đặt ngay lập tức <===
+        TorchInventory.Instance.SetPlacingMode(false);
+        // ===================================================
+
         SpawnTorchAtCell(cell, fromLoad: false);
+        
         // ghi log
         if (WorldChangeLogger.I != null) WorldChangeLogger.I.AddTorch(cell);
         return true;

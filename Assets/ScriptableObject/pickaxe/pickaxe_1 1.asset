@@ -18,6 +18,6 @@ MonoBehaviour:
   basePower: 2
   maxDurability: 80
   durabilityLossPerBlock: 1
-  repairFullCost: 50
+  repairFullCost: 90
   upgradeCost: 700
   handSprite: {fileID: -1905470421138940660, guid: be2a33b18138c7040ad698329dc869ff, type: 3}

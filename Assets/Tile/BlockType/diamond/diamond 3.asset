@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: diamond 3
   m_EditorClassIdentifier: 
   id: emeral
-  tile: {fileID: 11400000, guid: 38e8b2b768df2f247b2f59bb620224d9, type: 2}
+  tile: {fileID: 11400000, guid: 2db8d99720542714d90ebe04a2844567, type: 2}
   breakable: 1
   hardness: 20
   drops:
   - item: {fileID: 11400000, guid: cc73ae25dcd59de439c972a78cf038af, type: 2}
     min: 2
-    max: 5
+    max: 3
     chance: 1
